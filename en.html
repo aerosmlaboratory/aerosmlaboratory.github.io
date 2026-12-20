@@ -336,7 +336,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['2024','Sertaç Demirezen','Effects of bullet impact on aluminium louver structures']
  ].map(([y,n,t])=>`<li><span class="y">${y}</span><span><b>${n}</b>. ${t}</span></li>`).join('');
 
- const doi = d => d ? ` <a href="https://doi.org/${d}">doi:${d}</a>` : '';
+ const doi = d => d ? (d.startsWith('http') ? ` <a href="${d}">IEEE Xplore</a>` : ` <a href="https://doi.org/${d}">doi:${d}</a>`) : '';
  $('pubs').innerHTML = [
   ['2026','Demirezen S., Altun, Karadeniz, Demirhan, Usta F.','Comparison of the ballistic performance of 6063, 6061, 6082 aluminum alloy louvers under 7.62 mm bullet impact','Materials Testing','10.1515/mt-2025-0113'],
   ['2025','Bilgin M., Sül, Özkan, Yolum, Türkmen H.S., Usta F.','Impact Response of Carbon Fiber Sandwich Panels with Honeycomb Core by using Experimental, Numerical and Analytical Methods','Journal of Aeronautics and Space Technologies',''],
@@ -361,7 +361,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
  $('confs').innerHTML = [
   ['2026','Yumuk, Bağcı, Turan, Beşdok, Usta F.','Compressive and Energy Absorption Behavior of Polyurethane Foam-Reinforced FCC and Octet Lattice Structures','RAST 2026, IEEE','10.1109/rast69551.2026.11672403'],
-  ['2026','Usta F. et al.','The Effects of 3D Printing Orientation and Temperature on the Tensile Strength of Materials in FDM Technology','RAST 2026, IEEE','10.1109/rast69551.2026.11672630'],
+  ['2026','Usta F. et al.','The Effects of 3D Printing Orientation and Temperature on the Tensile Strength of Materials in FDM Technology','RAST 2026, IEEE','https://ieeexplore.ieee.org/abstract/document/11672630'],
   ['2026','Beşdok, Turan, Yumuk, Yıldız, Cebeci, Usta F.','Investigation of the Effects of Manual and Waterjet Cutting Methods on the Mechanical Properties of Carbon Fiber Composite Materials','Future in Composite Materials, Springer Proceedings in Materials','10.1007/978-3-032-28148-7_12'],
   ['2024','Göner S., Usta F.','Investigation of stress and velocity relation in complex geometric structures: calculation of the constant coefficient','3. Bilsel International Aspendos Scientific Researches Congress'],
   ['2024','Avşar K.B., Usta F.','Air Cooling System Design and Optimizations for two Turbocharger Heavy Fuel Engines of MALE','3. Bilsel International Ahlat Scientific Researches Congress'],
