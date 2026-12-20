@@ -342,20 +342,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['net','Machine learning','Machine learning methods such as physics-informed neural networks (PINNs).']
  ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
- // Laboratuvar görevlileri: [ad, fotoğraf (ör. 'assets/team/ad-soyad.jpg'), kısa tanıtım, [[bağlantı adı, adres], ...]]
+ // Laboratuvar görevlileri: [ad, düzey (phd/msc/bsc), fotoğraf (ör. 'assets/team/ad-soyad.jpg'), kısa tanıtım, [[bağlantı adı, adres], ...]]
+ const LEVEL = {phd:'PhD student',msc:'MSc student',bsc:'Undergraduate student'};
  $('staff').innerHTML = [
-  ['Zehra Demirhan','','',[]],
-  ['Kerim Selim Turan','','',[]],
-  ['Atiye Yumuk','','',[]],
-  ['Feyza Yazıcı','','',[]],
-  ['Yağmur Akın','','',[]],
-  ['Zeliha İrem Elbir','','',[]],
-  ['Eylül Rumeysa Kolay','','',[]],
-  ['Fatma Yıldırım','','',[]],
-  ['Tuğba Aydın','','',[]],
-  ['Kadir Karcı','','',[]],
-  ['Hasan Avdan','','',[]]
- ].map(([n,img,bio,links])=>`<div class="card person">${img?`<img src="${img}" alt="${n}" loading="lazy">`:`<div class="av">${(w=>w[0][0]+(w.length>1?w[w.length-1][0]:''))(n.split(' ').filter(Boolean))}</div>`}<p class="role">Laboratory assistant</p><h3>${n}</h3>${bio?`<p class="bio">${bio}</p>`:''}${links.length?`<div class="links">${links.map(([t,u])=>`<a href="${u}">${t}</a>`).join('')}</div>`:''}</div>`).join('');
+  ['Ali Süleyman','phd','','',[]],
+  ['Atiye Yumuk','msc','','',[]],
+  ['Mediha Rabia Özyiğit','msc','','',[]],
+  ['Arif Furkan Yandık','msc','','',[]],
+  ['Zehra Demirhan','bsc','','',[]],
+  ['Kerim Selim Turan','bsc','','',[]],
+  ['Feyza Yazıcı','bsc','','',[]],
+  ['Yağmur Akın','bsc','','',[]],
+  ['Zeliha İrem Elbir','bsc','','',[]],
+  ['Eylül Rumeysa Kolay','bsc','','',[]],
+  ['Fatma Yıldırım','bsc','','',[]],
+  ['Tuğba Aydın','bsc','','',[]],
+  ['Kadir Karcı','bsc','','',[]],
+  ['Hasan Avdan','bsc','','',[]]
+ ].map(([n,lv,img,bio,links])=>`<div class="card person">${img?`<img src="${img}" alt="${n}" loading="lazy">`:`<div class="av">${(w=>w[0][0]+(w.length>1?w[w.length-1][0]:''))(n.split(' ').filter(Boolean))}</div>`}<p class="role">${LEVEL[lv]}</p><h3>${n}</h3>${bio?`<p class="bio">${bio}</p>`:''}${links.length?`<div class="links">${links.map(([t,u])=>`<a href="${u}">${t}</a>`).join('')}</div>`:''}</div>`).join('');
 
  $('team').innerHTML = [
   ['TÜBİTAK 2209-A/B','15 projects','3 in 2023, 7 in 2024, 5 in 2026'],
