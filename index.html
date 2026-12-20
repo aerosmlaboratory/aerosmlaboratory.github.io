@@ -110,6 +110,7 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
 .staff .person .links{justify-content:center}
 .staff .person .links a{background:light-dark(#0b16400d,#ffffff1a)}
 .person{text-align:center}
+.gp{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.gp span{display:inline-flex;align-items:center;gap:8px;font-size:14px;padding:4px 12px 4px 4px;border:1px solid var(--line);border-radius:999px}.pubs .gp i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:700 11px Sora,sans-serif;font-style:normal;color:#fff;background:linear-gradient(135deg,var(--night2),var(--sky))}
 .av{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-family:Sora;font-weight:700;font-size:28px;color:#fff;background:linear-gradient(135deg,var(--night2),var(--sky))}
 .person .role{color:var(--gold);font-weight:600;font-size:14px;margin:0 0 6px}
 .lead-pi{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:var(--night);color:#fff;border-radius:18px;padding:28px;margin-bottom:28px}
@@ -450,7 +451,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['Kompozit Laminatlarda Ply Drop-Off Geometrisinin Gerilme Yığılması ve Statik Dayanıma Etkisinin Araştırılması','Adem Mubah, Bilal Yıldız, Ekin Berk Karakış, Jiyan Adıgüzel'],
   ['Derin Su Koşullarından Serbest Bırakılan Pasif Bir Taşıyıcı Sistemin Hidrostatik Tasarımı ve Yüzeye Çıkış Performansının İncelenmesi','Emre Kılıç, Hasan Babayiğit'],
   ['Süpersonik Bir İnsansız Hava Aracının Kavramsal Tasarımı ve Aerodinamik-Yapısal Performansının İncelenmesi',''],
- ].map(([t,s],i)=>`<li><span class="y">${i+1}</span><span><b>${t}</b>${s?`<br><span style="color:var(--mute)">Öğrenciler: ${s}</span>`:''}</span></li>`).join('');
+ ].map(([t,s],i)=>`<li><span class="y">${i+1}</span><span><b>${t}</b>${s?`<div class="gp">${s.split(', ').map(n=>`<span><i>${ini(n)}</i>${n}</span>`).join('')}</div>`:''}</span></li>`).join('');
 
  $('theses').innerHTML = [
   ['2025','Samet Göner','Investigation of stress and velocity relation in complex geometric structures: Calculation of the constant coefficient'],
