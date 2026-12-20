@@ -84,6 +84,12 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
 .stat{background:var(--night);color:#fff;border-radius:14px;padding:22px}
 .stat b{display:block;font-family:Sora;font-size:30px;color:var(--gold)}
 @media(max-width:820px){.two{grid-template-columns:1fr}}
+.support{margin-top:28px}
+.support h3{margin-bottom:12px}
+.years{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.years li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.years b{font-family:Sora,system-ui,sans-serif;color:light-dark(#2a5ea8,var(--sky))}
+.support .sub{color:var(--mute);font-size:15px;margin:12px 0 0}
 
 /* cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
@@ -176,6 +182,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
    <p>The Aero S&amp;M Laboratory is a research group in the Department of Aeronautical Engineering, Faculty of Aeronautics and Astronautics, Gebze Technical University, led by Assoc. Prof. Dr. Fatih Usta.</p>
    <p>We carry out experimental, numerical and analytical work on auxetic and hierarchical cellular structures, sandwich panels with honeycomb and foam cores, crash tubes and 3D-printed metamaterials. Our work is funded by TÜBİTAK, Turkish Aerospace (TUSAŞ) and university projects, with joint publications with the University of Bristol and the University of Louisville.</p>
    <p>Our goal is to bring imagination and engineering together for lighter and safer aircraft and spacecraft, and to train our undergraduate and graduate students as capable researchers in the field.</p>
+   <p>We work with students from GTÜ Aeronautical Engineering first and foremost, as well as Mechanical Engineering, Materials Science and Engineering, and Electronics Engineering.</p>
+   <div class="support">
+    <h3>Funded student projects</h3>
+    <ul class="years">
+     <li><b>2022</b><span>1 TUSAŞ LIFT-UP MSc student</span></li>
+     <li><b>2023</b><span>3 TÜBİTAK 2209 projects</span></li>
+     <li><b>2024</b><span>7 TÜBİTAK 2209-A and 2209-B projects, 1 TUSAŞ LIFT-UP project</span></li>
+     <li><b>2025</b><span>5 TUSAŞ LIFT-UP projects</span></li>
+     <li><b>2026</b><span>5 TÜBİTAK 2209-A and 2209-B projects, 2 TUSAŞ LIFT-UP projects</span></li>
+    </ul>
+    <p class="sub">Our industry-funded projects were supported by TUSAŞ, TCI and Altınay.</p>
+   </div>
   </div>
   <div class="stats" id="stats"></div>
  </div>
@@ -280,7 +298,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  const $ = id => document.getElementById(id);
 
  $('stats').innerHTML = [
-  ['19','Journal articles'],['23','Papers and chapters'],['13+','Research projects'],['6','Completed MSc theses']
+  ['19','Journal articles'],['23','Papers and chapters'],['13+','Research projects'],['6','Completed MSc theses'],['15','TÜBİTAK 2209 student projects'],['8','TUSAŞ LIFT-UP projects']
  ].map(([n,t])=>`<div class="stat"><b>${n}</b>${t}</div>`).join('');
 
  $('research').innerHTML = [
