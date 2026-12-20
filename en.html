@@ -110,7 +110,7 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
 .staff .person .links{justify-content:center}
 .staff .person .links a{background:light-dark(#0b16400d,#ffffff1a)}
 .person{text-align:center}
-.gp{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.gp span{display:inline-flex;align-items:center;gap:8px;font-size:14px;padding:4px 12px 4px 4px;border:1px solid var(--line);border-radius:999px}.pubs .gp i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:700 11px Sora,sans-serif;font-style:normal;color:#fff;background:linear-gradient(135deg,var(--night2),var(--sky))}
+.gpt{font-size:17px;margin:26px 0 14px;display:flex;gap:12px;align-items:baseline}.gpt span{font-family:Sora;font-weight:700;color:var(--sky);font-size:18px;min-width:20px}
 .av{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-family:Sora;font-weight:700;font-size:28px;color:#fff;background:linear-gradient(135deg,var(--night2),var(--sky))}
 .person .role{color:var(--gold);font-weight:600;font-size:14px;margin:0 0 6px}
 .lead-pi{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:var(--night);color:#fff;border-radius:18px;padding:28px;margin-bottom:28px}
@@ -266,7 +266,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div class="grid staff" id="staff"></div>
   <h3 style="margin-top:40px">Graduation project teams (2026–2027)</h3>
   <p class="lead" style="margin-bottom:16px">Undergraduate graduation projects carried out in our laboratory.</p>
-  <ul class="pubs" id="gradproj"></ul>
+  <div id="gradproj"></div>
   <h3 style="margin-top:40px">Undergraduate research projects</h3>
   <p class="lead" style="margin-bottom:16px">Since 2023, 15 TÜBİTAK 2209-A/B and 8 TUSAŞ LIFT-UP undergraduate projects under our supervision have been funded.</p>
   <div class="grid" id="team"></div>
@@ -451,7 +451,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['Investigation of the Effect of Ply Drop-Off Geometry on Stress Concentration and Static Strength in Composite Laminates','Adem Mubah, Bilal Yıldız, Ekin Berk Karakış, Jiyan Adıgüzel'],
   ['Hydrostatic Design and Surfacing Performance of a Passive Carrier System Released from Deep-Water Conditions','Emre Kılıç, Hasan Babayiğit'],
   ['Conceptual Design and Aero-Structural Performance Assessment of a Supersonic Unmanned Aerial Vehicle',''],
- ].map(([t,s],i)=>`<li><span class="y">${i+1}</span><span><b>${t}</b>${s?`<div class="gp">${s.split(', ').map(n=>`<span><i>${ini(n)}</i>${n}</span>`).join('')}</div>`:''}</span></li>`).join('');
+ ].map(([t,s],i)=>`<h4 class="gpt"><span>${i+1}</span>${t}</h4>${s?`<div class="grid staff">${s.split(', ').map(n=>`<div class="card person"><div class="av">${ini(n)}</div><h3>${n}</h3></div>`).join('')}</div>`:''}`).join('');
 
  $('theses').innerHTML = [
   ['2025','Samet Göner','Investigation of stress and velocity relation in complex geometric structures: Calculation of the constant coefficient'],
