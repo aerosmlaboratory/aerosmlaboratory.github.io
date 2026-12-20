@@ -272,6 +272,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div class="grid" id="team"></div>
   <h4 class="gpt" style="margin-top:32px">TUSAŞ LIFT-UP projects</h4>
   <ul class="pubs" id="liftup"></ul>
+  <h4 class="gpt" style="margin-top:32px">TÜBİTAK 2209-A/B projects</h4>
+  <ul class="pubs" id="t2209"></ul>
   <h3 style="margin-top:40px">Completed MSc theses</h3>
   <ul class="pubs" id="theses"></ul>
  </div>
@@ -457,6 +459,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['2025',0,'Thermal Fatigue Optimization of Composite Sandwich Panels','Burcu Şen, Gökay Arda, Yiğit Efe Akbaba, Berat Mert Yılmaz'],
   ['2024',0,'Manufacturing and Testing of Lattice Cell Structures with Different Polymer Materials','Fatih Mehmet Karkınlı, İlkay Kokoç, Hasan Can Aydın'],
  ].map(([y,on,t,n])=>`<li><span class="y">${y}</span><span><span class="tag${on?'':' done'}">${on?'Ongoing':'Completed'}</span><b>${t}</b><br>${n}</span></li>`).join('');
+
+ // TÜBİTAK 2209 projeleri: [yıl, program, başlık, ekip]
+ $('t2209').innerHTML = [
+  ['2023','2209-A','Investigation of the Effects of Auxetic and Non-Auxetic Core Structures on the Flexural Strength and Energy Absorption Capacity of Metal and Composite Sandwich Beams','Yunus Emre Bağ, Talya Tezer, Deniz Karal, Eda Özmen'],
+  ['2023','2209-A','Investigation of Functionally Graded 2D Lattice Auxetic and Non-Auxetic Core Structures in Metal and Composite Sandwich Panels under Low-Velocity Impact Loading','Gediz Bal, Mustafa Kaan Bostancıoğlu, Oğuzhan Emre Sağer, Beyza Karapınar'],
+  ['2023','2209-A','Comparison of the Mechanical Performance of Various Bending- and Stretching-Dominated Lattice Structures under Compressive Loading','Muratcan Calış, Muhammed Eren Kalyoncu, Muhammed Eren Tıraş'],
+ ].map(([y,p,t,n])=>`<li><span class="y">${y}</span><span><span class="tag done">${p}</span><b>${t}</b><br>${n}</span></li>`).join('');
 
  // Bitirme takımları: tanıtım metni eklemek için ilgili öğrencinin tanitim alanını doldurun.
  const GRAD = [
