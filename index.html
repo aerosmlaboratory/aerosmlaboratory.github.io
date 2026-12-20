@@ -549,8 +549,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   [0,'2022–2023','TÜBİTAK 1002','Hiyerarşik Hücreli Oksetik Yapıların Ezilme Davranışının İncelenmesi ve Mekanik Performansının Eniyilemesi','Yürütücü'],
   [0,'2021–2023','TUSAŞ yüksek lisans programı','Çarpma hasarı sonrası sandviç panellerin statik dayanımı','Danışman'],
   [0,'2022','Jon Rieger Seed Grant, University of Louisville (ABD)','Eklemeli imalat araştırması','Araştırmacı']
- ].map(([on,y,f,t,r])=>`<li><span class="y" style="font-size:15px">${y}</span><span><span class="tag${on?'':' done'}">${on?'Devam ediyor':'Tamamlandı'}</span><b>${f}</b>. ${t}.</span></li>`).join('')
- + '<p class="note" style="margin-top:8px">Proje adları kısaltılmış veya çevrilmiştir, resmi adlarla kontrol edilecek.</p>';
+ ].map(([on,y,f,t,r])=>`<li><span class="y" style="font-size:15px">${y}</span><span><span class="tag${on?'':' done'}">${on?'Devam ediyor':'Tamamlandı'}</span><b>${f}</b>. ${t}.</span></li>`).join('');
 
  $('facilities').innerHTML = [
   ['f_sem','Mikroskopi','EDS’li SEM incelemeleri ve optik mikroskopla görüntü incelemeleri.'],

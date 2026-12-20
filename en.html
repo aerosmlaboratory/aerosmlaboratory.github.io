@@ -549,8 +549,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   [0,'2022–2023','TÜBİTAK 1002','Investigation of the Crushing Behaviour of Hierarchical Cellular Auxetic Structures and Optimization of Their Mechanical Performance','Principal investigator'],
   [0,'2021–2023','TUSAŞ MSc programme','Static strength of sandwich panels after impact damage','Advisor'],
   [0,'2022','Jon Rieger Seed Grant, University of Louisville (USA)','Additive manufacturing research','Researcher']
- ].map(([on,y,f,t,r])=>`<li><span class="y" style="font-size:15px">${y}</span><span><span class="tag${on?'':' done'}">${on?'Ongoing':'Completed'}</span><b>${f}</b>. ${t}.</span></li>`).join('')
- + '<p class="note" style="margin-top:8px">Project titles are shortened or translated; to be checked against official titles.</p>';
+ ].map(([on,y,f,t,r])=>`<li><span class="y" style="font-size:15px">${y}</span><span><span class="tag${on?'':' done'}">${on?'Ongoing':'Completed'}</span><b>${f}</b>. ${t}.</span></li>`).join('');
 
  $('facilities').innerHTML = [
   ['f_sem','Microscopy','SEM with EDS and optical microscope imaging.'],
