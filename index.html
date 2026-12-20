@@ -263,12 +263,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   </div>
   <h3>Laboratuvar Görevlileri</h3>
   <div class="grid staff" id="staff"></div>
+  <h3 style="margin-top:40px">Bitirme takımları (2026–2027)</h3>
+  <p class="lead" style="margin-bottom:16px">Laboratuvarımızda yürütülen lisans bitirme projeleri.</p>
+  <ul class="pubs" id="gradproj"></ul>
   <h3 style="margin-top:40px">Lisans araştırma projeleri</h3>
   <p class="lead" style="margin-bottom:16px">Danışmanlığımızda 2023’ten bu yana 15 TÜBİTAK 2209-A/B ve 8 TUSAŞ LIFT-UP lisans projesi desteklendi.</p>
   <div class="grid" id="team"></div>
-  <h3 style="margin-top:40px">Lisans bitirme projeleri (2026–2027)</h3>
-  <p class="lead" style="margin-bottom:16px">Laboratuvarımızda yürütülen lisans bitirme projeleri.</p>
-  <ul class="pubs" id="gradproj"></ul>
   <h3 style="margin-top:40px">Tamamlanan yüksek lisans tezleri</h3>
   <ul class="pubs" id="theses"></ul>
  </div>
@@ -448,7 +448,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  $('gradproj').innerHTML = [
   ['VTOL Platformlarında İniş Yüklerinin Sönümlenmesi İçin Esnek ve Enerji Emici Yapısal Parça Tasarımı','Muhammed Coşkun, Süleyman Enes Acar'],
   ['Kompozit Laminatlarda Ply Drop-Off Geometrisinin Gerilme Yığılması ve Statik Dayanıma Etkisinin Araştırılması','Adem Mubah, Bilal Yıldız, Ekin Berk Karakış, Jiyan Adıgüzel'],
-  ['Derin Su Koşullarından Serbest Bırakılan Pasif Bir Taşıyıcı Sistemin Hidrostatik Tasarımı ve Yüzeye Çıkış Performansının İncelenmesi','Emre Kılıç, Hasan Babayiğit, MUSTAFA_TBD'],
+  ['Derin Su Koşullarından Serbest Bırakılan Pasif Bir Taşıyıcı Sistemin Hidrostatik Tasarımı ve Yüzeye Çıkış Performansının İncelenmesi','Emre Kılıç, Hasan Babayiğit'],
   ['Süpersonik Bir İnsansız Hava Aracının Kavramsal Tasarımı ve Aerodinamik-Yapısal Performansının İncelenmesi',''],
  ].map(([t,s],i)=>`<li><span class="y">${i+1}</span><span><b>${t}</b>${s?`<br><span style="color:var(--mute)">Öğrenciler: ${s}</span>`:''}</span></li>`).join('');
 
