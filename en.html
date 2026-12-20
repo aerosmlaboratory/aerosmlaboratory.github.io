@@ -175,7 +175,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
    <p class="fac">Faculty of Aeronautics and Astronautics<br>Department of Aeronautical Engineering</p>
    </div>
    <h1>Aerospace Structures<br>&amp; Materials<br>Laboratory</h1>
-   <p class="sub">Aerospace Structures &amp; Materials Laboratory. We bring together structures, materials, fluids and artificial intelligence to solve engineering problems in aerospace.</p>
    <div class="btns">
     <a class="btn p" href="#arastirma">Our research</a>
     <a class="btn s" href="#haberler">Lab news</a>
@@ -197,7 +196,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div>
    <h2>About us</h2>
    <p>The Aero S&amp;M Laboratory is a research group in the Department of Aeronautical Engineering, Faculty of Aeronautics and Astronautics, Gebze Technical University, led by Assoc. Prof. Dr. Fatih Usta.</p>
-   <p>We carry out experimental, numerical and analytical work on auxetic and hierarchical cellular structures, sandwich panels with honeycomb and foam cores, crash tubes and 3D-printed metamaterials. We also work on vibration mechanics, structural optimization with methods such as genetic algorithms, particle swarm optimization (PSO) and Taguchi, hydrostatic and hydrodynamic CFD analysis and passive underwater carriers, aeroacoustics, biocomposites, and machine learning methods such as physics-informed neural networks (PINNs). Our work is funded by TÜBİTAK, Turkish Aerospace (TUSAŞ) and university projects, with joint publications with the University of Bristol and the University of Louisville.</p>
+   <p>We carry out experimental, numerical and analytical work on auxetic and hierarchical cellular structures, sandwich panels with honeycomb and foam cores, crash tubes and 3D-printed metamaterials. We also work on vibration mechanics, structural optimization with methods such as genetic algorithms, particle swarm optimization (PSO) and Taguchi, hydrostatic and hydrodynamic CFD analysis and passive underwater carriers, aeroacoustics, biocomposites, non-Newtonian materials and hydrogels, and machine learning methods such as physics-informed neural networks (PINNs). Our work is funded by TÜBİTAK, Turkish Aerospace (TUSAŞ) and university projects, with joint publications with the University of Bristol and the University of Louisville.</p>
    <p>Our goal is to bring imagination and engineering together for lighter and safer aircraft and spacecraft, and to train our undergraduate and graduate students as capable researchers in the field.</p>
    <p>We work with students from GTÜ Aeronautical Engineering first and foremost, as well as Mechanical Engineering, Materials Science and Engineering, and Electronics Engineering.</p>
    <div class="support">
@@ -311,6 +310,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   leaf:'<path d="M10 38C10 20 22 9 40 8c0 18-11 30-28 30Z M10 38 28 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>',
   net:'<circle cx="10" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="34" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="24" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="38" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="38" cy="34" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 15l6 7 M14 33l6-7 M28 22l6-7 M28 26l6 7" stroke="currentColor" stroke-width="2.5"/>',
   sound:'<path d="M8 19h8l10-8v26l-10-8H8Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 18a8 8 0 0 1 0 12 M36 13a14 14 0 0 1 0 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
+  gel:'<path d="M24 6c8 10 14 17 14 24a14 14 0 0 1-28 0c0-7 6-14 14-24Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M17 31a7 7 0 0 0 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
   tele:'<path d="M8 22 34 10l3 7-26 12Z M22 26l-8 16 M24 26l8 16 M38 8l4 9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>',
   grid:'<path d="M6 6h36v36H6Z M6 18h36 M6 30h36 M18 6v36 M30 6v36" fill="none" stroke="currentColor" stroke-width="2.5"/>'
  };
@@ -331,6 +331,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['sound','Aeroacoustics','Sound absorption performance of additively manufacturable acoustic panels with lattice and TPMS cell topologies.'],
   ['flow','CFD and underwater vehicles','Hydrostatic and hydrodynamic analysis; flow analysis of passive underwater carriers.'],
   ['leaf','Biocomposites','Manufacturing and mechanical behaviour of biocomposite materials.'],
+  ['gel','Non-Newtonian materials and hydrogels','Mechanical behaviour of non-Newtonian fluids and hydrogels.'],
   ['net','Machine learning','Machine learning methods such as physics-informed neural networks (PINNs).']
  ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
