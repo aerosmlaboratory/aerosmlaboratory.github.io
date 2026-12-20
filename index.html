@@ -288,7 +288,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <section id="projeler">
  <div class="wrap">
   <h2>Projeler</h2>
-  <p class="lead">Yürütücü, araştırmacı ve danışman olarak yer aldığımız projeler.</p>
+  <p class="lead">Laboratuvarımızın yer aldığı projeler.</p>
   <ul class="pubs" id="projects"></ul>
  </div>
 </section>
@@ -511,7 +511,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   [0,'2017–2018','TÜBİTAK 1001','3B ökzetik kafes yapıların balistik ve düşük hızlı çarpma performansının sayısal ve deneysel incelenmesi','Araştırmacı'],
   [0,'2015–2017','TUSAŞ','Mermi çarpmasının helikopter palası ve kanopisine etkileri','Araştırmacı'],
   [0,'2013–2015','TÜBİTAK 1001','İç içe ezilme tüplerinin ezilme ve çarpışma davranışı','Araştırmacı']
- ].map(([on,y,f,t,r])=>`<li><span class="y" style="font-size:15px">${y}</span><span><span class="tag${on?'':' done'}">${on?'Devam ediyor':'Tamamlandı'}</span><b>${f}</b>. ${t}. <i>${r}</i></span></li>`).join('')
+ ].map(([on,y,f,t,r])=>`<li><span class="y" style="font-size:15px">${y}</span><span><span class="tag${on?'':' done'}">${on?'Devam ediyor':'Tamamlandı'}</span><b>${f}</b>. ${t}.</span></li>`).join('')
  + '<p class="note" style="margin-top:8px">Proje adları kısaltılmış veya çevrilmiştir, resmi adlarla kontrol edilecek.</p>';
 
  $('facilities').innerHTML = [
