@@ -102,6 +102,12 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
 .card p{margin:0;color:var(--mute)}
 
 /* team */
+.staff{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.staff .person img{width:96px;height:96px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 14px}
+.staff .person h3{font-size:17px;margin:0 0 4px}
+.staff .person .bio{font-size:14px;margin-top:8px}
+.staff .person .links{justify-content:center}
+.staff .person .links a{background:light-dark(#0b16400d,#ffffff1a)}
 .person{text-align:center}
 .av{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-family:Sora;font-weight:700;font-size:28px;color:#fff;background:linear-gradient(135deg,var(--night2),var(--sky))}
 .person .role{color:var(--gold);font-weight:600;font-size:14px;margin:0 0 6px}
@@ -237,7 +243,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
     </div>
    </div>
   </div>
-  <h3>Undergraduate research projects</h3>
+  <h3>Laboratory Assistants</h3>
+  <div class="grid staff" id="staff"></div>
+  <h3 style="margin-top:40px">Undergraduate research projects</h3>
   <p class="lead" style="margin-bottom:16px">Since 2023, 15 TÜBİTAK 2209-A/B and 8 TUSAŞ LIFT-UP undergraduate projects under our supervision have been funded.</p>
   <div class="grid" id="team"></div>
   <h3 style="margin-top:40px">Completed MSc theses</h3>
@@ -333,6 +341,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['gel','Non-Newtonian materials and hydrogels','Mechanical behaviour of non-Newtonian fluids and hydrogels.'],
   ['net','Machine learning','Machine learning methods such as physics-informed neural networks (PINNs).']
  ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
+
+ // Laboratuvar görevlileri: [ad, fotoğraf (ör. 'assets/team/ad-soyad.jpg'), kısa tanıtım, [[bağlantı adı, adres], ...]]
+ $('staff').innerHTML = [
+  ['Zehra Demirhan','','',[]],
+  ['Kerim Selim Turan','','',[]],
+  ['Atiye Yumuk','','',[]],
+  ['Feyza Yazıcı','','',[]],
+  ['Yağmur Akın','','',[]],
+  ['Zeliha İrem Elbir','','',[]],
+  ['Eylül Rumeysa Kolay','','',[]],
+  ['Fatma Yıldırım','','',[]]
+ ].map(([n,img,bio,links])=>`<div class="card person">${img?`<img src="${img}" alt="${n}" loading="lazy">`:`<div class="av">${(w=>w[0][0]+(w.length>1?w[w.length-1][0]:''))(n.split(' ').filter(Boolean))}</div>`}<p class="role">Laboratory assistant</p><h3>${n}</h3>${bio?`<p class="bio">${bio}</p>`:''}${links.length?`<div class="links">${links.map(([t,u])=>`<a href="${u}">${t}</a>`).join('')}</div>`:''}</div>`).join('');
 
  $('team').innerHTML = [
   ['TÜBİTAK 2209-A/B','15 projects','3 in 2023, 7 in 2024, 5 in 2026'],
