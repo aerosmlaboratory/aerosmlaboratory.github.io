@@ -164,7 +164,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
 #newsdlg .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 14px}#newsdlg .gal img{aspect-ratio:1;object-fit:cover;border-radius:8px}
 #newsdlg ul{margin:0 0 12px;padding-left:20px}#newsdlg li{margin-bottom:6px}
-.pubs.more:not(.open) li:nth-child(n+4){display:none}.morebtn{margin-top:12px;min-height:44px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:inherit;font:inherit;font-weight:600;cursor:pointer}.morebtn:hover{border-color:light-dark(#2a5ea8,var(--sky))}
+.pubs.more:not(.open) li:nth-child(n+4):not(.pin){display:none}.morebtn{margin-top:12px;min-height:44px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:inherit;font:inherit;font-weight:600;cursor:pointer}.morebtn:hover{border-color:light-dark(#2a5ea8,var(--sky))}
 </style>
 </head>
 <body>
@@ -471,6 +471,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['2016','Mullaoglu, Usta F., Turkmen H.S., Kazancı, Balkan, Akay','Deformation behavior of the polycarbonate plates subjected to impact loading','Procedia Engineering, 167, 143–150','10.1016/j.proeng.2016.11.681']
  ].map(([y,a,t,j,d])=>`<li><span class="y">${y}</span><span>${a}. <b>${t}</b>. <i>${j}</i>.${doi(d)}</span></li>`).join('');
 
+ const PIN = ["Design of Hybrid Auxetic Metamaterials for Enhanced Energy Absorption", "Numerical and Experimental Impact Analysis of Stepped and Concentric Crash Tubes", "Optimization of Cylindrical Curved Composite Panels Using Response Surface", "Numerical and Experimental Investigation of Curved Sandwich Panels and Plates", "Crash Response of Composite Multitubular Structures"];
  $('confs').innerHTML = [
   ['2026','Yumuk, Bağcı, Turan, Beşdok, Usta F.','Compressive and Energy Absorption Behavior of Polyurethane Foam-Reinforced FCC and Octet Lattice Structures','RAST 2026, IEEE','10.1109/rast69551.2026.11672403'],
   ['2026','Usta F. et al.','The Effects of 3D Printing Orientation and Temperature on the Tensile Strength of Materials in FDM Technology','RAST 2026, IEEE','https://ieeexplore.ieee.org/abstract/document/11672630'],
@@ -496,7 +497,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['2016','Usta F., Eren, Türkmen H.S., Kazancı, Mecitoğlu','Numerical Investigation of Foam Filled Axially Loaded Multitubular Structures','ICILSM 2016, Turin'],
   ['2015','Usta F., Eren, Türkmen H.S., Kazancı, Mecitoğlu','Numerical Investigation of Stepped Concentric Crash Tubes Subjected to Axial Impact: The Effects of Number of Tubes','RAST 2015, İstanbul'],
   ['2015','Eren, Usta F., Türkmen H.S., Kazancı, Mecitoğlu','Axial Crash and Crush Response of Novel Nested Tube Designs','ICM12, Karlsruhe']
- ].map(([y,a,t,j,d])=>`<li><span class="y">${y}</span><span>${a}. <b>${t}</b>. <i>${j}</i>.${doi(d)}</span></li>`).join('');
+ ].map(([y,a,t,j,d])=>`<li${PIN.some(k=>t.startsWith(k))?' class="pin"':''}><span class="y">${y}</span><span>${a}. <b>${t}</b>. <i>${j}</i>.${doi(d)}</span></li>`).join('');
 
  $('projects').innerHTML = [
   [1,'2024–2026','TÜBİTAK 3501 Kariyer','Improving the crushing and impact resistance of hexagonal and re-entrant honeycombs with structural hierarchy, hybrid and multi-material approaches','Principal investigator'],
