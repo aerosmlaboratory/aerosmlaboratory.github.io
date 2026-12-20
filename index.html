@@ -175,7 +175,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
    <p class="fac">Havacılık ve Uzay Bilimleri Fakültesi<br>Uçak Mühendisliği Bölümü</p>
    </div>
    <h1>Havacılık ve Uzay<br>Yapıları ve Malzemeleri<br>Laboratuvarı</h1>
-   <p class="sub">Aerospace Structures &amp; Materials Laboratory. Kompozitler, hücresel yapılar ve meta-malzemelerle; çarpmaya, ezilmeye ve balistik yüklere dayanıklı hafif havacılık ve uzay yapıları tasarlıyor, simüle ediyor ve test ediyoruz.</p>
+   <p class="sub">Aerospace Structures &amp; Materials Laboratory. Yapı, malzeme, akışkanlar ve yapay zekâyı bir araya getirerek havacılık ve uzayın mühendislik problemlerine çözüm üretiyoruz.</p>
    <div class="btns">
     <a class="btn p" href="#arastirma">Araştırmalarımız</a>
     <a class="btn s" href="#haberler">Labdan haberler</a>
@@ -197,7 +197,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div>
    <h2>Hakkımızda</h2>
    <p>Aero S&amp;M Laboratuvarı, Gebze Teknik Üniversitesi Havacılık ve Uzay Bilimleri Fakültesi, Uçak Mühendisliği Bölümü bünyesinde Doç. Dr. Fatih Usta yürütücülüğünde çalışan bir araştırma grubudur.</p>
-   <p>Ökzetik ve hiyerarşik hücresel yapılar, bal peteği ve köpük çekirdekli sandviç paneller, ezilme tüpleri ve 3B baskı meta-malzemeler üzerine deneysel, sayısal ve analitik çalışmalar yürütüyoruz. Çalışmalarımız TÜBİTAK, TUSAŞ ve üniversite projeleriyle desteklenmekte; Bristol ve Louisville üniversiteleriyle ortak yayınlarla sürmektedir.</p>
+   <p>Ökzetik ve hiyerarşik hücresel yapılar, bal peteği ve köpük çekirdekli sandviç paneller, ezilme tüpleri ve 3B baskı meta-malzemeler üzerine deneysel, sayısal ve analitik çalışmalar yürütüyoruz. Bunların yanında titreşim mekaniği, genetik algoritma, parçacık sürü optimizasyonu (PSO) ve Taguchi gibi yöntemlerle yapısal optimizasyon, hidrostatik ve hidrodinamik CFD analizleri ve su altı pasif taşıyıcılar, aeroakustik, biyokompozitler ve fizik bilgili sinir ağları (PINN) gibi makine öğrenmesi yöntemleri üzerine çalışıyoruz. Çalışmalarımız TÜBİTAK, TUSAŞ ve üniversite projeleriyle desteklenmekte; Bristol ve Louisville üniversiteleriyle ortak yayınlarla sürmektedir.</p>
    <p>Amacımız, hayal gücünü mühendislikle buluşturarak daha hafif ve daha güvenli hava ve uzay araçlarına katkı sağlamak, lisans ve lisansüstü öğrencilerimizi bu alanda yetkin araştırmacılar olarak yetiştirmektir.</p>
    <p>Başta GTÜ Uçak Mühendisliği olmak üzere Makine Mühendisliği, Malzeme Bilimi ve Mühendisliği ve Elektronik Mühendisliği öğrencileriyle birlikte çalışıyoruz.</p>
    <div class="support">
@@ -310,6 +310,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   flow:'<path d="M6 16c6-6 12 6 18 0s12-6 18 0 M6 26c6-6 12 6 18 0s12-6 18 0 M6 36c6-6 12 6 18 0s12-6 18 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
   leaf:'<path d="M10 38C10 20 22 9 40 8c0 18-11 30-28 30Z M10 38 28 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>',
   net:'<circle cx="10" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="34" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="24" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="38" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="38" cy="34" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 15l6 7 M14 33l6-7 M28 22l6-7 M28 26l6 7" stroke="currentColor" stroke-width="2.5"/>',
+  sound:'<path d="M8 19h8l10-8v26l-10-8H8Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 18a8 8 0 0 1 0 12 M36 13a14 14 0 0 1 0 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
   tele:'<path d="M8 22 34 10l3 7-26 12Z M22 26l-8 16 M24 26l8 16 M38 8l4 9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>',
   grid:'<path d="M6 6h36v36H6Z M6 18h36 M6 30h36 M18 6v36 M30 6v36" fill="none" stroke="currentColor" stroke-width="2.5"/>'
  };
@@ -325,8 +326,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['crack','Çarpma ve ezilme dayanımı','Ezilme tüpleri, enerji sönümleme, düşük hızlı çarpma ve araç pasif güvenliği.'],
   ['rocket','Balistik çarpma ve patlama','Sandviç panellerin ve metal yapıların yüksek hızlı mermi çarpmasına tepkisi.'],
   ['wing','Kompozit ve sandviç paneller','Bal peteği ve köpük çekirdekli, çift eğrilikli kompozit sandviç paneller.'],
-  ['grid','Sonlu elemanlar ve optimizasyon','Sayısal modelleme, Taguchi, yanıt yüzeyi ve genetik algoritma ile yapısal optimizasyon.'],
-  ['wave','Eklemeli imalat, yorulma ve titreşim','3B baskı numuneler, poliüretan köpükler, yorulma ve titreşim davranışı.'],
+  ['grid','Sonlu elemanlar ve yapısal optimizasyon','Sayısal modelleme; genetik algoritma, parçacık sürü optimizasyonu (PSO), Taguchi ve yanıt yüzeyi yöntemleriyle yapısal optimizasyon.'],
+  ['wave','Titreşim mekaniği ve yorulma','Yapıların titreşim davranışı ve yorulması; 3B baskı numuneler ve poliüretan köpükler.'],
+  ['sound','Aeroakustik','Lattice ve TPMS hücre topolojili, eklemeli imalatla üretilebilen akustik panellerin ses sönümleme performansı.'],
   ['flow','CFD ve su altı araçları','Hidrostatik ve hidrodinamik analizler; su altı pasif taşıyıcıların akış analizi.'],
   ['leaf','Biyokompozitler','Biyokompozit malzemelerin üretimi ve mekanik davranışı.'],
   ['net','Makine öğrenmesi','Fizik bilgili sinir ağları (PINN) gibi makine öğrenmesi yöntemleri.']
