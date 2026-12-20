@@ -266,6 +266,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <h3 style="margin-top:40px">Undergraduate research projects</h3>
   <p class="lead" style="margin-bottom:16px">Since 2023, 15 TÜBİTAK 2209-A/B and 8 TUSAŞ LIFT-UP undergraduate projects under our supervision have been funded.</p>
   <div class="grid" id="team"></div>
+  <h3 style="margin-top:40px">Undergraduate graduation projects (2026–2027)</h3>
+  <p class="lead" style="margin-bottom:16px">Undergraduate graduation projects carried out in our laboratory.</p>
+  <ul class="pubs" id="gradproj"></ul>
   <h3 style="margin-top:40px">Completed MSc theses</h3>
   <ul class="pubs" id="theses"></ul>
  </div>
@@ -441,6 +444,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['TUSAŞ LIFT-UP','8 projects','1 in 2024, 5 in 2025, 2 in 2026'],
   ['TUSAŞ LIFT-UP MSc','1 student','2022']
  ].map(([r,n,t])=>`<div class="card person"><p class="role">${r}</p><h3>${n}</h3><p>${t}</p></div>`).join('');
+
+ $('gradproj').innerHTML = [
+  ['Design of a Flexible, Energy-Absorbing Structural Component for Damping Landing Loads on VTOL Platforms',''],
+  ['Investigation of the Effect of Ply Drop-Off Geometry on Stress Concentration and Static Strength in Composite Laminates',''],
+  ['Hydrostatic Design and Surfacing Performance of a Passive Carrier System Released from Deep-Water Conditions',''],
+  ['Design of a Supersonic UAV',''],
+ ].map(([t,s],i)=>`<li><span class="y">${i+1}</span><span><b>${t}</b>${s?`<br><span style="color:var(--mute)">Students: ${s}</span>`:''}</span></li>`).join('');
 
  $('theses').innerHTML = [
   ['2025','Samet Göner','Investigation of stress and velocity relation in complex geometric structures: Calculation of the constant coefficient'],

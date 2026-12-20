@@ -266,6 +266,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <h3 style="margin-top:40px">Lisans araştırma projeleri</h3>
   <p class="lead" style="margin-bottom:16px">Danışmanlığımızda 2023’ten bu yana 15 TÜBİTAK 2209-A/B ve 8 TUSAŞ LIFT-UP lisans projesi desteklendi.</p>
   <div class="grid" id="team"></div>
+  <h3 style="margin-top:40px">Lisans bitirme projeleri (2026–2027)</h3>
+  <p class="lead" style="margin-bottom:16px">Laboratuvarımızda yürütülen lisans bitirme projeleri.</p>
+  <ul class="pubs" id="gradproj"></ul>
   <h3 style="margin-top:40px">Tamamlanan yüksek lisans tezleri</h3>
   <ul class="pubs" id="theses"></ul>
  </div>
@@ -441,6 +444,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['TUSAŞ LIFT-UP','8 proje','2024’te 1, 2025’te 5, 2026’da 2 proje'],
   ['TUSAŞ LIFT-UP yüksek lisans','1 öğrenci','2022']
  ].map(([r,n,t])=>`<div class="card person"><p class="role">${r}</p><h3>${n}</h3><p>${t}</p></div>`).join('');
+
+ $('gradproj').innerHTML = [
+  ['VTOL Platformlarında İniş Yüklerinin Sönümlenmesi İçin Esnek ve Enerji Emici Yapısal Parça Tasarımı',''],
+  ['Kompozit Laminatlarda Ply Drop-Off Geometrisinin Gerilme Yığılması ve Statik Dayanıma Etkisinin Araştırılması',''],
+  ['Derin Su Koşullarından Serbest Bırakılan Pasif Bir Taşıyıcı Sistemin Hidrostatik Tasarımı ve Yüzeye Çıkış Performansının İncelenmesi',''],
+  ['Süpersonik Bir İHA Tasarımı',''],
+ ].map(([t,s],i)=>`<li><span class="y">${i+1}</span><span><b>${t}</b>${s?`<br><span style="color:var(--mute)">Öğrenciler: ${s}</span>`:''}</span></li>`).join('');
 
  $('theses').innerHTML = [
   ['2025','Samet Göner','Investigation of stress and velocity relation in complex geometric structures: Calculation of the constant coefficient'],
