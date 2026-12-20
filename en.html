@@ -376,8 +376,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['hex','Composite panel manufacturing','Composite panel production by vacuum infusion.'],
   ['foam','PU foam production','Polyurethane foam and foam-filled structure production.'],
   ['saw','Specimen cutting','Part and specimen cutting with a circular saw bench.'],
-  ['crack','Mechanical testing','We carry out static tests using GTÜ’s in-house testing infrastructure, and dynamic tests, which are not available at our university, at other universities’ facilities through project funding.'],
-  ['tele','Space observation events','We organize space observation events with our telescope.']
+  ['crack','Mechanical testing','Static tests at GTÜ’s in-house testing facilities; dynamic tests at other universities through project funding.'],
+  ['tele','Space observation events','Space observation events with a telescope.']
  ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
  $('news').innerHTML = [
