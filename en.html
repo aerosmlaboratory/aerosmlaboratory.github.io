@@ -433,12 +433,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  ].map(([r,n,t])=>`<div class="card person"><p class="role">${r}</p><h3>${n}</h3><p>${t}</p></div>`).join('');
 
  $('theses').innerHTML = [
-  ['2025','Samet Göner','Stress and velocity relation in complex geometric structures'],
-  ['2025','Melih İçinsel','Preliminary design and weight estimation of turbofan engines'],
-  ['2025','Mehmet Enes Yalçın','Control strategies for mixed-flow military turbofan engines'],
-  ['2024','Kemal Buğra Avşar','Cooling system design for turbocharged diesel engines of high-altitude aircraft'],
-  ['2024','Mustafa Bilgin','High-velocity impact response of carbon fiber sandwich panels with honeycomb core'],
-  ['2024','Sertaç Demirezen','Effects of bullet impact on aluminium louver structures']
+  ['2025','Samet Göner','Investigation of stress and velocity relation in complex geometric structures: Calculation of the constant coefficient'],
+  ['2025','Melih İçinsel','Preliminary Turbofan Engine Design, Weight and Estimation'],
+  ['2025','Mehmet Enes Yalçın','Mixed Flow Military Turbofan Control Strategies'],
+  ['2024','Kemal Buğra Avşar','Air Cooling System Design And Optimizations For Reciprocating Two Turbocharger Diesel Engines Of High Altitude Air Vehicles'],
+  ['2024','Mustafa Bilgin','Experimental And Numerical Investigation Of High Velocity Impact Response Of Carbon Fiber Sandwich Panel With Honeycomb Core'],
+  ['2024','Sertaç Demirezen','6063, 6061, 6082 Alüminyum Malzemeden İmal Edilmiş Menfez Yapilarinda Mermi Çarpmasi Sonucunda Oluşan Etkiler']
  ].map(([y,n,t])=>`<li><span class="y">${y}</span><span><b>${n}</b>. ${t}</span></li>`).join('');
 
  const doi = d => d ? (d.startsWith('http') ? ` <a href="${d}">IEEE Xplore</a>` : ` <a href="https://doi.org/${d}">doi:${d}</a>`) : '';
