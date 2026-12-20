@@ -58,7 +58,7 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
 .gtu{display:inline-flex;align-items:center;gap:14px;margin-bottom:22px;text-decoration:none;color:#fff}
 .gtu img{display:block;height:64px;width:auto}
 .gtu span{font-family:Sora,system-ui,sans-serif;font-weight:700;font-size:clamp(18px,2.4vw,24px);line-height:1.15;max-width:11em}
-.hero .fac{color:#c9d3f2;font-size:15px;margin:0 0 18px}
+.hero .fac{color:#fff;font-size:clamp(16px,1.65vw,20px);font-weight:600;line-height:1.5;margin:0 0 20px;padding-left:12px;border-left:3px solid var(--gold);max-width:52ch}
 .hero p.sub{font-size:18px;color:#c9d3f2;max-width:56ch}
 .hero figure{margin:0;justify-self:center}
 .hero figure img{width:min(460px,100%);aspect-ratio:1;border-radius:50%;filter:drop-shadow(0 24px 50px #000a)}
@@ -236,8 +236,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
    </div>
   </div>
   <h3>Lisans araştırma projeleri</h3>
-  <p class="lead" style="margin-bottom:16px">Danışmanlığımızda yürütülen 4 TUSAŞ LIFT-UP (2023–2024) ve 3 TÜBİTAK 2209-A (2024–2025) projesi.</p>
-  <p class="note">Öğrenci adları ve proje başlıkları eklenecek.</p>
+  <p class="lead" style="margin-bottom:16px">Danışmanlığımızda 2023’ten bu yana 15 TÜBİTAK 2209-A/B ve 8 TUSAŞ LIFT-UP lisans projesi desteklendi.</p>
   <div class="grid" id="team"></div>
   <h3 style="margin-top:40px">Tamamlanan yüksek lisans tezleri</h3>
   <ul class="pubs" id="theses"></ul>
@@ -324,8 +323,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
  $('team').innerHTML = [
-  ['TUSAŞ LIFT-UP','Proje 1–4','2023–2024'],
-  ['TÜBİTAK 2209-A','Proje 1–3','2024–2025']
+  ['TÜBİTAK 2209-A/B','15 proje','2023’te 3, 2024’te 7, 2026’da 5 proje'],
+  ['TUSAŞ LIFT-UP','8 proje','2024’te 1, 2025’te 5, 2026’da 2 proje'],
+  ['TUSAŞ LIFT-UP yüksek lisans','1 öğrenci','2022']
  ].map(([r,n,t])=>`<div class="card person"><p class="role">${r}</p><h3>${n}</h3><p>${t}</p></div>`).join('');
 
  $('theses').innerHTML = [
@@ -389,8 +389,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
  $('projects').innerHTML = [
   [1,'2024–2026','TÜBİTAK 3501 Kariyer','Altıgen ve ters açılı (re-entrant) bal peteklerinin ezilme ve çarpma dayanımının yapısal hiyerarşi, hibrit ve çok malzemeli yaklaşımlarla iyileştirilmesi','Yürütücü'],
-  [1,'2024–2025','TÜBİTAK 2209-A (3 proje)','Lisans araştırma projeleri','Danışman'],
-  [1,'2023–2024','TUSAŞ LIFT-UP (4 proje)','Lisans araştırma projeleri','Danışman'],
+  [1,'2023–2026','TÜBİTAK 2209-A/B (15 proje)','Lisans araştırma projeleri','Danışman'],
+  [1,'2024–2026','TUSAŞ LIFT-UP (8 proje)','Lisans araştırma projeleri','Danışman'],
   [0,'2022–2023','TÜBİTAK 1002','Yeni hiyerarşik ökzetik hücresel yapıların ezilme davranışı ve mekanik performanslarının optimizasyonu','Yürütücü'],
   [0,'2021–2023','TUSAŞ yüksek lisans programı','Çarpma hasarı sonrası sandviç panellerin statik dayanımı','Danışman'],
   [0,'2022','Jon Rieger Seed Grant, University of Louisville (ABD)','Eklemeli imalat araştırması','Araştırmacı'],
