@@ -371,21 +371,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  + '<p class="note" style="margin-top:8px">Proje adları kısaltılmış veya çevrilmiştir, resmi adlarla kontrol edilecek.</p>';
 
  $('facilities').innerHTML = [
-  ['scope','Mikroskopi','SEM analizleri ve optik mikroskopla görüntü incelemeleri.'],
+  ['scope','Mikroskopi','EDS’li SEM incelemeleri ve optik mikroskopla görüntü incelemeleri.'],
   ['print','Eklemeli imalat','SLA ve FDM tabanlı 3B yazıcılarla numune ve prototip üretimi.'],
   ['hex','Kompozit panel üretimi','Vakum infüzyon yöntemiyle kompozit panel üretimi.'],
   ['foam','PU köpük üretimi','Poliüretan köpük ve köpük dolgulu yapı üretimi.'],
   ['saw','Numune kesimi','Dairesel testere tezgâhıyla parça ve numune kesimi.'],
-  ['crack','Mekanik testler','GTÜ bünyesindeki test altyapılarında statik testler, proje bütçeleriyle diğer üniversitelerde dinamik testler.'],
+  ['crack','Mekanik testler','Basma, çekme, eğme ve kayma testleri.'],
   ['tele','Uzay gözlem etkinlikleri','Teleskopla uzay gözlem etkinlikleri.']
  ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
  $('news').innerHTML = [
+  ['2026','Dünyanın en etkili bilim insanları listesinde','Doç. Dr. Fatih Usta, Stanford Üniversitesi ve Elsevier’in hazırladığı “Dünyanın En Etkili Bilim İnsanları” (World’s Top 2% Scientists) listesinde Yıllık Etki kategorisinde ikinci kez yer aldı.','https://www.gtu.edu.tr/icerik/8/31876/display.aspx'],
   ['2026','Materials Testing dergisinde yeni makale','Alüminyum menfezlerin 7.62 mm mermi çarpması altındaki balistik performansı üzerine çalışmamız yayımlandı.','10.1515/mt-2025-0113'],
   ['2026','RAST 2026 bildirisi','Poliüretan köpük takviyeli FCC ve oktet kafes yapıların basma ve enerji sönümleme davranışı RAST 2026\'da sunuldu.','10.1109/rast69551.2026.11672403'],
   ['2025','Üç yeni yüksek lisans mezunu','Samet Göner, Melih İçinsel ve Mehmet Enes Yalçın yüksek lisans tezlerini tamamladı.',''],
   ['2024','TÜBİTAK 3501 Kariyer projemiz başladı','Bal peteği yapıların ezilme ve çarpma dayanımını hiyerarşik ve çok malzemeli tasarımla artırmayı hedefleyen projemiz 2024–2026 yıllarında sürüyor.','']
- ].map(([y,h,p,d])=>`<article><time>${y}</time><h3>${h}</h3><p>${p}${d?` <a href="https://doi.org/${d}">Yayına git</a>`:''}</p></article>`).join('');
+ ].map(([y,h,p,d])=>`<article><time>${y}</time><h3>${h}</h3><p>${p}${d?(d.startsWith('http')?` <a href="${d}">Habere git</a>`:` <a href="https://doi.org/${d}">Yayına git</a>`):''}</p></article>`).join('');
 
  $('yr').textContent = new Date().getFullYear();
 }

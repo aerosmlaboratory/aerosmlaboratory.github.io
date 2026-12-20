@@ -371,21 +371,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  + '<p class="note" style="margin-top:8px">Project titles are shortened or translated; to be checked against official titles.</p>';
 
  $('facilities').innerHTML = [
-  ['scope','Microscopy','SEM analysis and optical microscope imaging.'],
+  ['scope','Microscopy','SEM with EDS and optical microscope imaging.'],
   ['print','Additive manufacturing','Specimen and prototype production with SLA and FDM 3D printers.'],
   ['hex','Composite panel manufacturing','Composite panel production by vacuum infusion.'],
   ['foam','PU foam production','Polyurethane foam and foam-filled structure production.'],
   ['saw','Specimen cutting','Part and specimen cutting with a circular saw bench.'],
-  ['crack','Mechanical testing','Static tests at GTÜ’s in-house testing facilities; dynamic tests at other universities through project funding.'],
+  ['crack','Mechanical testing','Compression, tension, bending and shear tests.'],
   ['tele','Space observation events','Space observation events with a telescope.']
  ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
  $('news').innerHTML = [
+  ['2026','Listed among the world’s most influential scientists','Assoc. Prof. Fatih Usta was included in the Stanford University and Elsevier “World’s Top 2% Scientists” list for the second time, in the single-year impact category.','https://www.gtu.edu.tr/icerik/8/31876/display.aspx'],
   ['2026','New article in Materials Testing','Our study on the ballistic performance of aluminium alloy louvers under 7.62 mm bullet impact has been published.','10.1515/mt-2025-0113'],
   ['2026','Paper at RAST 2026','Our work on the compressive and energy absorption behaviour of polyurethane foam-reinforced FCC and octet lattices was presented at RAST 2026.','10.1109/rast69551.2026.11672403'],
   ['2025','Three new MSc graduates','Samet Göner, Melih İçinsel and Mehmet Enes Yalçın completed their MSc theses.',''],
   ['2024','TÜBİTAK 3501 Career project started','Our project on improving the crushing and impact resistance of honeycombs through hierarchical and multi-material design runs from 2024 to 2026.','']
- ].map(([y,h,p,d])=>`<article><time>${y}</time><h3>${h}</h3><p>${p}${d?` <a href="https://doi.org/${d}">Read the paper</a>`:''}</p></article>`).join('');
+ ].map(([y,h,p,d])=>`<article><time>${y}</time><h3>${h}</h3><p>${p}${d?(d.startsWith('http')?` <a href="${d}">Read the news</a>`:` <a href="https://doi.org/${d}">Read the paper</a>`):''}</p></article>`).join('');
 
  $('yr').textContent = new Date().getFullYear();
 }
