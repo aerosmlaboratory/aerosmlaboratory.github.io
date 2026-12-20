@@ -307,6 +307,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   print:'<path d="M12 18V6h24v12 M6 18h36v16H6Z M14 30h20v12H14Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>',
   foam:'<circle cx="16" cy="18" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="31" cy="15" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="28" cy="32" r="8" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="13" cy="35" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/>',
   saw:'<circle cx="24" cy="22" r="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 3"/><circle cx="24" cy="22" r="3" fill="currentColor"/><path d="M4 40h40" stroke="currentColor" stroke-width="2.5"/>',
+  flow:'<path d="M6 16c6-6 12 6 18 0s12-6 18 0 M6 26c6-6 12 6 18 0s12-6 18 0 M6 36c6-6 12 6 18 0s12-6 18 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
+  leaf:'<path d="M10 38C10 20 22 9 40 8c0 18-11 30-28 30Z M10 38 28 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>',
+  net:'<circle cx="10" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="34" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="24" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="38" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="38" cy="34" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 15l6 7 M14 33l6-7 M28 22l6-7 M28 26l6 7" stroke="currentColor" stroke-width="2.5"/>',
   tele:'<path d="M8 22 34 10l3 7-26 12Z M22 26l-8 16 M24 26l8 16 M38 8l4 9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>',
   grid:'<path d="M6 6h36v36H6Z M6 18h36 M6 30h36 M18 6v36 M30 6v36" fill="none" stroke="currentColor" stroke-width="2.5"/>'
  };
@@ -323,7 +326,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['rocket','Ballistic impact and blast','Response of sandwich panels and metal structures to high-velocity projectile impact.'],
   ['wing','Composite and sandwich panels','Doubly curved composite sandwich panels with honeycomb and foam cores.'],
   ['grid','Finite elements and optimization','Numerical modelling and structural optimization with Taguchi, response surface and genetic algorithms.'],
-  ['wave','Additive manufacturing, fatigue and vibration','3D-printed specimens, polyurethane foams, fatigue and vibration behaviour.']
+  ['wave','Additive manufacturing, fatigue and vibration','3D-printed specimens, polyurethane foams, fatigue and vibration behaviour.'],
+  ['flow','CFD and underwater vehicles','Hydrostatic and hydrodynamic analysis; flow analysis of passive underwater carriers.'],
+  ['leaf','Biocomposites','Manufacturing and mechanical behaviour of biocomposite materials.'],
+  ['net','Machine learning','Machine learning methods such as physics-informed neural networks (PINNs).']
  ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
  $('team').innerHTML = [
