@@ -351,7 +351,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['Yağmur Akın','','',[]],
   ['Zeliha İrem Elbir','','',[]],
   ['Eylül Rumeysa Kolay','','',[]],
-  ['Fatma Yıldırım','','',[]]
+  ['Fatma Yıldırım','','',[]],
+  ['Tuğba Aydın','','',[]],
+  ['Kadir Karcı','','',[]],
+  ['Hasan Avdan','','',[]]
  ].map(([n,img,bio,links])=>`<div class="card person">${img?`<img src="${img}" alt="${n}" loading="lazy">`:`<div class="av">${(w=>w[0][0]+(w.length>1?w[w.length-1][0]:''))(n.split(' ').filter(Boolean))}</div>`}<p class="role">Laboratory assistant</p><h3>${n}</h3>${bio?`<p class="bio">${bio}</p>`:''}${links.length?`<div class="links">${links.map(([t,u])=>`<a href="${u}">${t}</a>`).join('')}</div>`:''}</div>`).join('');
 
  $('team').innerHTML = [
