@@ -160,7 +160,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 .areas{columns:2 240px;column-gap:28px;margin:4px 0 1.2em;padding:0;list-style:none}
 .areas li{break-inside:avoid;position:relative;margin:0 0 8px;padding:6px 10px 6px 36px;border-radius:10px;background:light-dark(#f2f5fb,#101b45);line-height:1.4}
 .areas li::before{content:"";position:absolute;left:10px;top:50%;width:16px;height:16px;transform:translateY(-50%) rotate(45deg);background:light-dark(#2a5ea8,var(--sky));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z'/%3E%3C/svg%3E") center/contain no-repeat}
-@media(min-width:821px){.hero figure{align-self:stretch;justify-self:stretch;width:100%;position:relative;margin:0;min-height:0}.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:0}}
+@media(min-width:821px){.hero figure{align-self:stretch;justify-self:stretch;width:100%;position:relative;margin:0;min-height:0}.hero figure img{position:absolute;top:4px;left:0;right:0;width:100%;height:calc(100% - 84px);object-fit:contain;border-radius:0}}
 </style>
 </head>
 <body>
@@ -364,7 +364,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   cfd:`<path d="M8 32c0-5 6-8 14-8h22l12 5v6l-12 5H22c-8 0-14-3-14-8Z" ${F}/><path d="M8 32c0-5 6-8 14-8h22l12 5v6l-12 5H22c-8 0-14-3-14-8Z M48 26l6-8h4l-2 11 M48 38l6 8h4l-2-11 M20 25v14" ${S}/><path d="M2 18c12-2 24-2 34 0s20 2 26-2 M2 46c12 2 24 2 34 0s20-2 26 2 M2 10c14-2 30-2 42 0s14 2 18 0 M2 54c14 2 30 2 42 0s14-2 18 0" ${S} opacity=".45"/><circle cx="60" cy="32" r="1.6" fill="currentColor"/><circle cx="62" cy="26" r="1" fill="currentColor"/>`,
   bio:`<path d="M8 30C8 14 20 4 38 4c1 17-11 27-30 26Z" ${F}/><path d="M8 30C8 14 20 4 38 4c1 17-11 27-30 26Z M8 30L30 10 M17 22l-1-7 M17 22l7 1 M24 16l-1-6 M24 16l7 1" ${S}/>${iso(34,`<path d="M2 6c6 2 12-2 20 1 M1 13c7 2 14-2 22 1 M2 20c6 2 12-2 20 1" ${S} stroke-width="1" ${NS}/>`,'bi0',.7)}`,
   gel:`<path d="M32 6c10 13 18 22 18 32a18 18 0 0 1-36 0c0-10 8-19 18-32Z" ${F}/><path d="M32 6c10 13 18 22 18 32a18 18 0 0 1-36 0c0-10 8-19 18-32Z" ${S}/><path d="M24 36l8-6 8 6-3 9h-10Z M24 36l-3-3 M40 36l3-3 M32 30v-5" ${S} opacity=".7"/><circle cx="24" cy="36" r="2" fill="currentColor"/><circle cx="40" cy="36" r="2" fill="currentColor"/><circle cx="32" cy="30" r="2" fill="currentColor"/>`,
-  ml:`${[[10,18],[10,32],[10,46],[32,12],[32,26],[32,40],[32,54],[54,26],[54,40]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" ${F}/><circle cx="${x}" cy="${y}" r="4" ${S}/>`).join('')}<path d="${[[10,18],[10,32],[10,46]].flatMap(([a,b])=>[12,26,40,54].map(y=>`M${a+4} ${b}L28 ${y}`)).join(' ')} ${[12,26,40,54].flatMap(y=>[26,40].map(b=>`M36 ${y}L50 ${b}`)).join(' ')}" ${S} stroke-width="1" opacity=".5"/>`
+  ml:`${[[10,18],[10,32],[10,46],[32,12],[32,26],[32,40],[32,54],[54,26],[54,40]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" ${F}/><circle cx="${x}" cy="${y}" r="4" ${S}/>`).join('')}<path d="${[[10,18],[10,32],[10,46]].flatMap(([a,b])=>[12,26,40,54].map(y=>`M${a+4} ${b}L28 ${y}`)).join(' ')} ${[12,26,40,54].flatMap(y=>[26,40].map(b=>`M36 ${y}L50 ${b}`)).join(' ')}" ${S} stroke-width="1" opacity=".5"/>`,
+  f_sem:`<path d="M24 4h16v10l4 4v14l-6 6H26l-6-6V18l4-4Z" ${F}/><path d="M24 4h16v10l4 4v14l-6 6H26l-6-6V18l4-4Z M20 22h24 M20 28h24" ${S}/><path d="M10 38h44v20H10Z" ${F}/><path d="M10 38h44v20H10Z" ${S}/><path d="M32 38v10" ${S} stroke-dasharray="2 2"/><path d="M24 52h16 M28 48h8v4h-8Z" ${S}/><path d="M46 44v10 M50 48v6" ${S} stroke-width="1.5" opacity=".6"/>`,
+  f_print:`<path d="M8 6h48v52H8Z" ${S}/><path d="M8 14h48" ${S} stroke-width="3"/><path d="M28 12h8v8l-4 4-4-4Z" ${F}/><path d="M28 12h8v8l-4 4-4-4Z" ${S}/><path d="M22 38h20v10H22Z" ${F}/><path d="M22 38h20 M22 42h20 M22 46h20 M22 38v10 M42 38v10 M24 30h16v8" ${S} stroke-width="1.3"/><path d="M32 24v6" ${S} stroke-dasharray="1.5 2"/><path d="M14 50h36" ${S} stroke-width="3"/>`,
+  f_infusion:`<path d="M4 50h56v6H4Z" ${F}/><path d="M4 50h56v6H4Z" ${S}/><path d="M12 44h40v6H12Z" ${F}/><path d="M12 44h40 M12 47h40" ${S} stroke-width="1.2"/><path d="M8 50C8 34 56 34 56 50" ${S} stroke-dasharray="4 2"/><path d="M14 40V22H4 M50 40V22h10 M57 18v8" ${S}/><path d="M18 39l6-3 M26 37l6-1 M34 36l6 1 M42 37l6 2" ${S} opacity=".5"/><circle cx="4" cy="22" r="2.5" fill="currentColor"/>`,
+  f_foam:`<path d="M16 26h32l-3 32H19Z" ${F}/><path d="M14 22h36 M16 22l3 36h26l3-36" ${S}/><path d="M16 26c0-10 6-12 10-12 1-6 11-6 12 0 4 0 10 2 10 12" ${F}/><path d="M16 26c0-10 6-12 10-12 1-6 11-6 12 0 4 0 10 2 10 12" ${S}/>${[[24,22,4],[34,18,3.5],[41,24,3],[26,34,3],[36,32,4],[30,45,3.5],[39,46,2.5],[23,48,2]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" ${S} stroke-width="1.3"/>`).join('')}`,
+  f_saw:`<path d="${(()=>{let d='';const n=16;for(let i=0;i<n;i++){const a=2*Math.PI*i/n,b=a+Math.PI/n*1.3;d+=(i?'L':'M')+(30+17*Math.cos(a)).toFixed(1)+' '+(28+17*Math.sin(a)).toFixed(1)+'L'+(30+22*Math.cos(b)).toFixed(1)+' '+(28+22*Math.sin(b)).toFixed(1)}return d+'Z'})()}" ${F}/><path d="${(()=>{let d='';const n=16;for(let i=0;i<n;i++){const a=2*Math.PI*i/n,b=a+Math.PI/n*1.3;d+=(i?'L':'M')+(30+17*Math.cos(a)).toFixed(1)+' '+(28+17*Math.sin(a)).toFixed(1)+'L'+(30+22*Math.cos(b)).toFixed(1)+' '+(28+22*Math.sin(b)).toFixed(1)}return d+'Z'})()}" ${S} stroke-width="1.5"/><circle cx="30" cy="28" r="4" ${S}/><path d="M2 46h60 M2 52h60" ${S}/><path d="M44 38h18v8H44Z" ${F}/><path d="M44 38h18v8H44Z" ${S}/>`,
+  f_utm:`<path d="M10 8v48 M54 8v48" ${S} stroke-width="3"/><path d="M6 6h52v6H6Z M4 54h56v6H4Z" ${F}/><path d="M6 6h52v6H6Z M4 54h56v6H4Z" ${S}/><path d="M24 12h16v8H24Z M24 46h16v8H24Z" ${F}/><path d="M24 12h16v8H24Z M24 46h16v8H24Z" ${S}/><path d="M27 20h10v4l-2 4v10l2 4v4H27v-4l2-4V28l-2-4Z" ${F}/><path d="M27 20h10v4l-2 4v10l2 4v4H27v-4l2-4V28l-2-4Z" ${S}/><path d="M48 16v-6 M45 13l3-3 3 3 M48 48v6 M45 51l3 3 3-3" ${S} stroke-width="1.5" opacity=".7"/>`,
+  f_tele:`<path d="M10 34l34-18 5 9-34 18Z" ${F}/><path d="M10 34l34-18 5 9-34 18Z M44 16l4-2 5 9-4 2 M30 33l-8 24 M30 33l8 24 M30 33v24" ${S}/><path d="M12 8l1.5 3 3 1.5-3 1.5-1.5 3-1.5-3-3-1.5 3-1.5Z M54 40l1 2 2 1-2 1-1 2-1-2-2-1 2-1Z" fill="currentColor"/><circle cx="26" cy="12" r="1.5" fill="currentColor"/><circle cx="58" cy="6" r="1.5" fill="currentColor"/>`
  };
  const rsvg = k => `<svg class="ill" viewBox="0 0 64 64" aria-hidden="true">${RI[k]}</svg>`;
  $('research').innerHTML = [
@@ -500,14 +507,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  + '<p class="note" style="margin-top:8px">Project titles are shortened or translated; to be checked against official titles.</p>';
 
  $('facilities').innerHTML = [
-  ['scope','Microscopy','SEM with EDS and optical microscope imaging.'],
-  ['print','Additive manufacturing','Specimen and prototype production with SLA and FDM 3D printers.'],
-  ['hex','Composite panel manufacturing','Composite panel production by vacuum infusion.'],
-  ['foam','PU foam production','Polyurethane foam and foam-filled structure production.'],
-  ['saw','Specimen cutting','Part and specimen cutting with a circular saw bench.'],
-  ['crack','Mechanical testing','Compression, tension, bending and shear tests.'],
-  ['tele','Space observation events','Space observation events with a telescope.']
- ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
+  ['f_sem','Microscopy','SEM with EDS and optical microscope imaging.'],
+  ['f_print','Additive manufacturing','Specimen and prototype production with SLA and FDM 3D printers.'],
+  ['f_infusion','Composite panel manufacturing','Composite panel production by vacuum infusion.'],
+  ['f_foam','PU foam production','Polyurethane foam and foam-filled structure production.'],
+  ['f_saw','Specimen cutting','Part and specimen cutting with a circular saw bench.'],
+  ['f_utm','Mechanical testing','Compression, tension, bending and shear tests.'],
+  ['f_tele','Space observation events','Space observation events with a telescope.']
+ ].map(([i,h,p])=>`<div class="card">${rsvg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
  const NEWS = [
   ['December 2026','Event on multiphase metamaterials in aerospace and SEM damage analysis','On 2 December 2026 we held an event for undergraduate students at the Aerospace Faculty, sharing the compressive behaviour of advanced metamaterials in aerospace structures and SEM-based damage analysis. The event was part of the GTÜ 110 course.','','assets/news/sem-etkinligi-2026.jpg','A moment from the event: a classroom full of students','On 2 December 2026 we held an event for undergraduate students. We shared the compressive behaviour of advanced metamaterials in aerospace structures and SEM-based damage analysis.'],
