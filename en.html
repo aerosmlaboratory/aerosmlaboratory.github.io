@@ -150,6 +150,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 #newsdlg a{color:light-dark(#0b1640,#9cc3ff);font-weight:600}
 #newsdlg .x{position:sticky;top:10px;float:right;margin:10px 10px -50px 0;width:40px;height:40px;border-radius:50%;border:0;background:#0b1640cc;color:#fff;font-size:26px;line-height:1;cursor:pointer;z-index:1}
 #newsdlg .x:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#persondlg{max-width:760px;width:calc(100% - 32px);border:0;border-radius:18px;padding:0;background:var(--night);color:#fff;box-shadow:0 30px 80px #0008}
+#persondlg::backdrop{background:#0b1640b3}
+#persondlg .lead-pi{margin:0}
+#persondlg .x{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:#ffffff22;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+#persondlg .x:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.staff .person .more{margin-top:10px;font:600 14px Inter,system-ui,sans-serif;color:light-dark(#2a5ea8,var(--sky));background:none;border:0;cursor:pointer;text-decoration:underline;padding:4px}
 </style>
 </head>
 <body>
@@ -342,24 +348,38 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   ['net','Machine learning','Machine learning methods such as physics-informed neural networks (PINNs).']
  ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
- // Laboratuvar görevlileri: [ad, düzey (phd/msc/bsc), fotoğraf (ör. 'assets/team/ad-soyad.jpg'), kısa tanıtım, [[bağlantı adı, adres], ...]]
+ // Laboratory assistants. Fill in fields as information arrives; empty fields are hidden.
+ // duzey: phd / msc / bsc · foto: e.g. assets/team/name-surname.jpg
+ const STAFF = [
+  {ad:'Ali Süleyman', duzey:'phd', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Atiye Yumuk', duzey:'msc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Mediha Rabia Özyiğit', duzey:'msc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Arif Furkan Yandık', duzey:'msc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Zehra Demirhan', duzey:'bsc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Kerim Selim Turan', duzey:'bsc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Feyza Yazıcı', duzey:'bsc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Yağmur Akın', duzey:'bsc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Zeliha İrem Elbir', duzey:'bsc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Eylül Rumeysa Kolay', duzey:'bsc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Fatma Yıldırım', duzey:'bsc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Tuğba Aydın', duzey:'bsc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Kadir Karcı', duzey:'bsc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''},
+  {ad:'Hasan Avdan', duzey:'bsc', foto:'', tanitim:'', scholar:'', orcid:'', researchgate:'', linkedin:'', eposta:''}
+ ];
  const LEVEL = {phd:'PhD student',msc:'MSc student',bsc:'Undergraduate student'};
- $('staff').innerHTML = [
-  ['Ali Süleyman','phd','','',[]],
-  ['Atiye Yumuk','msc','','',[]],
-  ['Mediha Rabia Özyiğit','msc','','',[]],
-  ['Arif Furkan Yandık','msc','','',[]],
-  ['Zehra Demirhan','bsc','','',[]],
-  ['Kerim Selim Turan','bsc','','',[]],
-  ['Feyza Yazıcı','bsc','','',[]],
-  ['Yağmur Akın','bsc','','',[]],
-  ['Zeliha İrem Elbir','bsc','','',[]],
-  ['Eylül Rumeysa Kolay','bsc','','',[]],
-  ['Fatma Yıldırım','bsc','','',[]],
-  ['Tuğba Aydın','bsc','','',[]],
-  ['Kadir Karcı','bsc','','',[]],
-  ['Hasan Avdan','bsc','','',[]]
- ].map(([n,lv,img,bio,links])=>`<div class="card person">${img?`<img src="${img}" alt="${n}" loading="lazy">`:`<div class="av">${(w=>w[0][0]+(w.length>1?w[w.length-1][0]:''))(n.split(' ').filter(Boolean))}</div>`}<p class="role">${LEVEL[lv]}</p><h3>${n}</h3>${bio?`<p class="bio">${bio}</p>`:''}${links.length?`<div class="links">${links.map(([t,u])=>`<a href="${u}">${t}</a>`).join('')}</div>`:''}</div>`).join('');
+ const ini = n => (w=>w[0][0]+(w.length>1?w[w.length-1][0]:''))(n.split(' ').filter(Boolean));
+ const pic = (p,cls) => p.foto ? `<img class="${cls||''}" src="${p.foto}" alt="${p.ad}" loading="lazy">` : `<div class="av">${ini(p.ad)}</div>`;
+ $('staff').innerHTML = STAFF.map((p,i)=>`<div class="card person">${pic(p)}<p class="role">${LEVEL[p.duzey]}</p><h3>${p.ad}</h3><button class="more" data-p="${i}">View profile</button></div>`).join('');
+ const pdlg = document.createElement('dialog'); pdlg.id = 'persondlg'; document.body.append(pdlg);
+ const plinks = p => [['Google Scholar',p.scholar],['ORCID',p.orcid],['ResearchGate',p.researchgate],['LinkedIn',p.linkedin],['E-mail',p.eposta&&('mailto:'+p.eposta)]].filter(x=>x[1]);
+ $('staff').addEventListener('click', e => {
+  const b = e.target.closest('button[data-p]'); if (!b) return;
+  const p = STAFF[+b.dataset.p], L = plinks(p);
+  pdlg.innerHTML = `<button class="x" aria-label="Close">×</button><div class="lead-pi">${pic(p,'pi')}<div><p class="role" style="color:var(--gold);font-weight:600;margin:0">${LEVEL[p.duzey]}</p><h3 style="font-size:24px;margin:.2em 0">${p.ad}</h3><p>${p.tanitim||'Introduction coming soon.'}</p>${L.length?`<div class="links">${L.map(([n,u])=>`<a href="${u}">${n}</a>`).join('')}</div>`:`<p style="opacity:.7">Links coming soon.</p>`}</div></div>`;
+  pdlg.querySelector('.x').onclick = () => pdlg.close();
+  pdlg.showModal();
+ });
+ pdlg.addEventListener('click', e => { if (e.target === pdlg) pdlg.close(); });
 
  $('team').innerHTML = [
   ['TÜBİTAK 2209-A/B','15 projects','3 in 2023, 7 in 2024, 5 in 2026'],
