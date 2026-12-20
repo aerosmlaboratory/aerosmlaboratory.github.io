@@ -228,7 +228,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
     <ul class="years">
      <li><b>2022</b><span>1 TUSAŞ LIFT-UP yüksek lisans öğrencisi</span></li>
      <li><b>2023</b><span>3 TÜBİTAK 2209 projesi</span></li>
-     <li><b>2024</b><span>7 TÜBİTAK 2209-A ve 2209-B projesi, 1 TUSAŞ LIFT-UP projesi</span></li>
+     <li><b>2024</b><span>7 TÜBİTAK 2209-A ve 2209-B projesi, 3 TUSAŞ LIFT-UP projesi</span></li>
      <li><b>2025</b><span>5 TÜBİTAK 2209-A ve 2209-B projesi, 5 TUSAŞ LIFT-UP projesi</span></li>
      <li><b>2026</b><span>2 TUSAŞ LIFT-UP projesi</span></li>
     </ul>
@@ -268,7 +268,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <p class="lead" style="margin-bottom:16px">Laboratuvarımızda yürütülen lisans bitirme projeleri.</p>
   <div id="gradproj"></div>
   <h3 style="margin-top:40px">Lisans araştırma projeleri</h3>
-  <p class="lead" style="margin-bottom:16px">Danışmanlığımızda 2023’ten bu yana 15 TÜBİTAK 2209-A/B ve 8 TUSAŞ LIFT-UP lisans projesi desteklendi.</p>
+  <p class="lead" style="margin-bottom:16px">Danışmanlığımızda 2023’ten bu yana 15 TÜBİTAK 2209-A/B ve 10 TUSAŞ LIFT-UP lisans projesi desteklendi.</p>
   <div class="grid" id="team"></div>
   <h4 class="gpt" style="margin-top:32px">TUSAŞ LIFT-UP projeleri</h4>
   <ul class="pubs" id="liftup"></ul>
@@ -352,7 +352,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  const $ = id => document.getElementById(id);
 
  $('stats').innerHTML = [
-  ['19','Dergi makalesi'],['23','Bildiri ve kitap bölümü'],['5','Araştırma projesi'],['6','Tamamlanan YL tezi'],['15','TÜBİTAK 2209 öğrenci projesi'],['8','TUSAŞ LIFT-UP projesi']
+  ['19','Dergi makalesi'],['23','Bildiri ve kitap bölümü'],['5','Araştırma projesi'],['6','Tamamlanan YL tezi'],['15','TÜBİTAK 2209 öğrenci projesi'],['10','TUSAŞ LIFT-UP projesi']
  ].map(([n,t])=>`<div class="stat"><b>${n}</b>${t}</div>`).join('');
 
  // Araştırma alanı çizimleri (64x64, iki tonlu)
@@ -446,7 +446,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
  $('team').innerHTML = [
   ['TÜBİTAK 2209-A/B','15 proje','2023’te 3, 2024’te 7, 2025’te 5 proje'],
-  ['TUSAŞ LIFT-UP','8 proje','2024’te 1, 2025’te 5, 2026’da 2 proje'],
+  ['TUSAŞ LIFT-UP','10 proje','2024’te 3, 2025’te 5, 2026’da 2 proje'],
   ['TUSAŞ LIFT-UP yüksek lisans','1 öğrenci','2022']
  ].map(([r,n,t])=>`<div class="card person"><p class="role">${r}</p><h3>${n}</h3><p>${t}</p></div>`).join('');
 
@@ -568,7 +568,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   [1,'2026','TUSAŞ LIFT-UP (2 proje)','Lisans araştırma projeleri','Danışman'],
   [1,'2026–2029','TÜBİTAK 1001','Biyoesinlenimli Post-Şok İzolasyon Metamalzemesi: Çok Eksenli Kilitlenmeli Hibrit Kalkan Tasarımı ve Balistik Doğrulaması (Yürütücü: İTÜ, GTÜ: araştırmacı)','Araştırmacı'],
   [0,'2023–2024','TÜBİTAK 2209-A/B (10 proje)','Lisans araştırma projeleri','Danışman'],
-  [0,'2024–2025','TUSAŞ LIFT-UP (6 proje)','Lisans araştırma projeleri','Danışman'],
+  [0,'2024–2025','TUSAŞ LIFT-UP (8 proje)','Lisans araştırma projeleri','Danışman'],
   [0,'2022–2023','TÜBİTAK 1002','Hiyerarşik Hücreli Oksetik Yapıların Ezilme Davranışının İncelenmesi ve Mekanik Performansının Eniyilemesi','Yürütücü'],
   [0,'2021–2023','TUSAŞ yüksek lisans programı','Çarpma hasarı sonrası sandviç panellerin statik dayanımı','Danışman'],
   [0,'2022','Jon Rieger Seed Grant, University of Louisville (ABD)','COVID-19 test swablarının eklemeli imalatla kafes (lattice) tabanlı tasarımı ve özgün swab tasarımlarının mekanik yükler altında hasta güvenliği ve konforu açısından incelenmesi','Araştırmacı']
