@@ -7,9 +7,9 @@ Sade, tek sayfalık statik site. Sunucu, veritabanı veya derleme gerektirmez.
 
 ## Yayına alma (GitHub Pages, ücretsiz)
 
-1. GitHub'da bir depo açın (ör. `aerosm-lab`) ve bu klasördeki dosyaları yükleyin.
+1. GitHub'da bir depo açın (`aerosmlaboratory.github.io`) ve bu klasördeki dosyaları yükleyin.
 2. Settings > Pages > Source: `main` dalı, `/ (root)`.
 3. Settings > Pages > Custom domain: `aerosm.gtu.edu.tr` yazın. Depoya içinde yalnızca `aerosm.gtu.edu.tr` yazan `CNAME` adlı bir dosya eklenir.
 4. GTÜ Bilgi İşlem'den şu DNS kaydını isteyin:
-   `aerosm.gtu.edu.tr  CNAME  <github-kullanici-adi>.github.io`
+   `aerosm.gtu.edu.tr  CNAME  aerosmlaboratory.github.io`
 5. Kayıt aktif olunca Pages ayarlarında "Enforce HTTPS" kutusunu işaretleyin.
