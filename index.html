@@ -235,7 +235,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <section id="olanaklar" class="alt">
  <div class="wrap">
   <h2>Olanaklar</h2>
-  <p class="lead">Laboratuvarımızdaki test, üretim ve hesaplama altyapısı.</p>
+  <p class="lead">Laboratuvarımızdaki üretim, inceleme ve test olanakları.</p>
   <div class="grid" id="facilities"></div>
  </div>
 </section>
@@ -268,6 +268,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   crack:'<path d="M8 40 40 8 M14 20l6 4-4 6 8 2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
   wave:'<path d="M4 24c5-10 9-10 14 0s9 10 14 0 9-10 12 0" fill="none" stroke="currentColor" stroke-width="2.5"/>',
   rocket:'<path d="M24 4c8 6 10 16 8 26H16C14 20 16 10 24 4Z M16 30l-6 8h8 M32 30l6 8h-8 M24 34v8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>',
+  scope:'<path d="M20 6h6v14h-6Z M23 20v6 M14 40h22 M30 40a10 10 0 0 0-4-16 M23 26a4 4 0 1 0 0 1" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
+  print:'<path d="M12 18V6h24v12 M6 18h36v16H6Z M14 30h20v12H14Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>',
+  foam:'<circle cx="16" cy="18" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="31" cy="15" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="28" cy="32" r="8" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="13" cy="35" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/>',
+  saw:'<circle cx="24" cy="22" r="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 3"/><circle cx="24" cy="22" r="3" fill="currentColor"/><path d="M4 40h40" stroke="currentColor" stroke-width="2.5"/>',
+  tele:'<path d="M8 22 34 10l3 7-26 12Z M22 26l-8 16 M24 26l8 16 M38 8l4 9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>',
   grid:'<path d="M6 6h36v36H6Z M6 18h36 M6 30h36 M18 6v36 M30 6v36" fill="none" stroke="currentColor" stroke-width="2.5"/>'
  };
  const svg = k => `<svg viewBox="0 0 48 48" aria-hidden="true">${ic[k]}</svg>`;
@@ -366,11 +371,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  + '<p class="note" style="margin-top:8px">Proje adları kısaltılmış veya çevrilmiştir, resmi adlarla kontrol edilecek.</p>';
 
  $('facilities').innerHTML = [
-  ['crack','Mekanik test','Basma, çekme, eğilme ve düşük hızlı çarpma (düşen ağırlık) test düzenekleri.'],
-  ['hex','Eklemeli imalat','3B yazıcılarla hücresel yapı ve meta-malzeme numune üretimi.'],
-  ['grid','Hesaplama','Sonlu eleman yazılımları ve iş istasyonları.']
- ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('')
- + '<p class="note" style="grid-column:1/-1">Örnek liste, laboratuvardaki gerçek cihazlarla güncellenecek.</p>';
+  ['scope','Mikroskopi','SEM analizleri ve optik mikroskopla görüntü incelemeleri.'],
+  ['print','Eklemeli imalat','SLA ve FDM tabanlı 3B yazıcılarla numune ve prototip üretimi.'],
+  ['hex','Kompozit panel üretimi','Vakum infüzyon yöntemiyle kompozit panel üretimi.'],
+  ['foam','PU köpük üretimi','Poliüretan köpük ve köpük dolgulu yapı üretimi.'],
+  ['saw','Numune kesimi','Dairesel testere tezgâhıyla parça ve numune kesimi.'],
+  ['crack','Mekanik testler (iş birliğiyle)','Statik testleri üniversitemizdeki bir başka laboratuvarda, dinamik testleri proje bütçesiyle diğer üniversitelerde yaptırıyoruz.'],
+  ['tele','Uzay gözlem etkinlikleri','Teleskopla uzay gözlem etkinlikleri düzenliyoruz.']
+ ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
  $('news').innerHTML = [
   ['2026','Materials Testing dergisinde yeni makale','Alüminyum menfezlerin 7.62 mm mermi çarpması altındaki balistik performansı üzerine çalışmamız yayımlandı.','10.1515/mt-2025-0113'],

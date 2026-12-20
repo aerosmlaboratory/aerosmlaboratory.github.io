@@ -235,7 +235,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <section id="olanaklar" class="alt">
  <div class="wrap">
   <h2>Facilities</h2>
-  <p class="lead">Testing, manufacturing and computing infrastructure in our laboratory.</p>
+  <p class="lead">Manufacturing, inspection and testing capabilities of our laboratory.</p>
   <div class="grid" id="facilities"></div>
  </div>
 </section>
@@ -268,6 +268,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   crack:'<path d="M8 40 40 8 M14 20l6 4-4 6 8 2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
   wave:'<path d="M4 24c5-10 9-10 14 0s9 10 14 0 9-10 12 0" fill="none" stroke="currentColor" stroke-width="2.5"/>',
   rocket:'<path d="M24 4c8 6 10 16 8 26H16C14 20 16 10 24 4Z M16 30l-6 8h8 M32 30l6 8h-8 M24 34v8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>',
+  scope:'<path d="M20 6h6v14h-6Z M23 20v6 M14 40h22 M30 40a10 10 0 0 0-4-16 M23 26a4 4 0 1 0 0 1" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
+  print:'<path d="M12 18V6h24v12 M6 18h36v16H6Z M14 30h20v12H14Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>',
+  foam:'<circle cx="16" cy="18" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="31" cy="15" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="28" cy="32" r="8" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="13" cy="35" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/>',
+  saw:'<circle cx="24" cy="22" r="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 3"/><circle cx="24" cy="22" r="3" fill="currentColor"/><path d="M4 40h40" stroke="currentColor" stroke-width="2.5"/>',
+  tele:'<path d="M8 22 34 10l3 7-26 12Z M22 26l-8 16 M24 26l8 16 M38 8l4 9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>',
   grid:'<path d="M6 6h36v36H6Z M6 18h36 M6 30h36 M18 6v36 M30 6v36" fill="none" stroke="currentColor" stroke-width="2.5"/>'
  };
  const svg = k => `<svg viewBox="0 0 48 48" aria-hidden="true">${ic[k]}</svg>`;
@@ -366,11 +371,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  + '<p class="note" style="margin-top:8px">Project titles are shortened or translated; to be checked against official titles.</p>';
 
  $('facilities').innerHTML = [
-  ['crack','Mechanical testing','Compression, tension, bending and low-velocity (drop-weight) impact test setups.'],
-  ['hex','Additive manufacturing','3D printing of cellular structure and metamaterial specimens.'],
-  ['grid','Computing','Finite element software and workstations.']
- ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('')
- + '<p class="note" style="grid-column:1/-1">Sample list, to be updated with the actual lab equipment.</p>';
+  ['scope','Microscopy','SEM analysis and optical microscope imaging.'],
+  ['print','Additive manufacturing','Specimen and prototype production with SLA and FDM 3D printers.'],
+  ['hex','Composite panel manufacturing','Composite panel production by vacuum infusion.'],
+  ['foam','PU foam production','Polyurethane foam and foam-filled structure production.'],
+  ['saw','Specimen cutting','Part and specimen cutting with a circular saw bench.'],
+  ['crack','Mechanical testing (through collaboration)','Static tests are run at another laboratory of our university, and dynamic tests at other universities through project budgets.'],
+  ['tele','Space observation events','We organize space observation events with our telescope.']
+ ].map(([i,h,p])=>`<div class="card">${svg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
 
  $('news').innerHTML = [
   ['2026','New article in Materials Testing','Our study on the ballistic performance of aluminium alloy louvers under 7.62 mm bullet impact has been published.','10.1515/mt-2025-0113'],
