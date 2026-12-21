@@ -462,6 +462,7 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
  const ini = n => (w=>w[0][0]+(w.length>1?w[w.length-1][0]:''))(n.split(' ').filter(Boolean));
  const pic = (p,cls) => p.foto ? `<img class="${cls||''}" src="${p.foto}" alt="${p.ad}" loading="lazy">` : `<div class="av">${ini(p.ad)}</div>`;
  $('staff').innerHTML = STAFF.map((p,i)=>`<div class="card person">${pic(p)}<p class="role">${LEVEL[p.duzey]}</p><h3>${p.ad}</h3><button class="more" data-p="${i}">Profili gör</button></div>`).join('');
+ $('staff').insertAdjacentHTML('beforeend', `<div class="card person"><img src="assets/team/lab-kedisi.jpg" alt="Laboratuvar kapısında bekleyen kedimiz" loading="lazy"><p class="role">Lab asistanımız</p><h3>Kedimiz</h3></div>`);
  const pdlg = document.createElement('dialog'); pdlg.id = 'persondlg'; document.body.append(pdlg);
  const plinks = p => [['Google Scholar',p.scholar],['ORCID',p.orcid],['ResearchGate',p.researchgate],['LinkedIn',p.linkedin],['E-posta',p.eposta&&('mailto:'+p.eposta)]].filter(x=>x[1]);
  $('staff').addEventListener('click', e => {
@@ -628,6 +629,7 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
   ['Darbe deneyi','Düşük hızlı darbe deneyleri; kuvvet–zaman verisinin kaydedilmesi ve sönümlenen enerjinin değerlendirilmesi.','assets/fac/darbe.jpg','Darbe deneyinde kaydedilen kuvvet–zaman eğrisi'],
   ['Statik çekme deneyi','Üniversal test cihazında standart numunelerle çekme deneyleri; dayanım, rijitlik ve kopma davranışının belirlenmesi.','assets/fac/cekme.jpg','Üniversal test cihazının çeneleri arasında çekme numunesi'],
   ['Kompozit üretimi (vakum infüzyon)','Vakum pompası ve torbalama malzemeleriyle vakum infüzyon yöntemiyle kompozit panel ve sandviç yapı üretimi.','assets/fac/kompozit-uretim.jpg','Vakum infüzyon düzeneği ve vakum pompası'],
+  ['PU köpük numuneleri','Poliüretan köpük üretimi ve basma testleri için numaralandırılmış köpük numunelerinin hazırlanması.','assets/fac/kopuk-numuneler.jpg','Numaralandırılmış poliüretan köpük numuneleri'],
   ['Stereo optik mikroskop','Bresser Analyth STR stereo mikroskopla numune yüzeylerinin ve hasar bölgelerinin derinlik algılı (3B görüşlü) incelenmesi.','assets/fac/stereo-mikroskop.jpg','Bresser Analyth STR stereo optik mikroskop'],
   ['SLA 3B yazıcı ve kürleme ünitesi','Anycubic Photon Mono M5s reçine (SLA) yazıcıyla yüksek çözünürlüklü numune üretimi; Anycubic Wash &amp; Cure 3 ile yıkama ve kürleme.','assets/fac/sla.jpg','Anycubic Photon Mono M5s SLA yazıcı ve Wash &amp; Cure 3 kürleme ünitesi'],
   ['Mekanik karıştırıcı','Serlab mekanik karıştırıcıyla 2100 rpm’ye kadar devirde reçine, köpük ve katkılı karışımların hazırlanması.','assets/fac/karistirici.jpg','Serlab mekanik karıştırıcı'],
