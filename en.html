@@ -190,6 +190,7 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
 .card .fphoto{display:block;width:calc(100% + 48px);max-width:none;margin:-24px -24px 16px;aspect-ratio:4/5;object-fit:cover;border-radius:13px 13px 0 0}
 #devices{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 .door{margin:0 0 28px}.door img{display:block;width:100%;aspect-ratio:3/1;object-fit:cover;border-radius:14px;border:1px solid var(--line)}.door figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.staff .person img.wideph{width:100%;height:auto;aspect-ratio:6/5;border-radius:10px;object-fit:cover}
 </style>
 </head>
 <body>
@@ -462,7 +463,7 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
  const ini = n => (w=>w[0][0]+(w.length>1?w[w.length-1][0]:''))(n.split(' ').filter(Boolean));
  const pic = (p,cls) => p.foto ? `<img class="${cls||''}" src="${p.foto}" alt="${p.ad}" loading="lazy">` : `<div class="av">${ini(p.ad)}</div>`;
  $('staff').innerHTML = STAFF.map((p,i)=>`<div class="card person">${pic(p)}<p class="role">${LEVEL[p.duzey]}</p><h3>${p.ad}</h3><button class="more" data-p="${i}">View profile</button></div>`).join('');
- $('staff').insertAdjacentHTML('beforeend', `<div class="card person"><img src="assets/team/lab-kedisi-sari-v2.jpg" alt="Our ginger cat sitting on a chair next to the microscope" loading="lazy"><p class="role">Our lab assistant</p><h3>Our ginger cat</h3></div><div class="card person"><img src="assets/team/lab-kedisi-3.jpg" alt="Our tabby kitten watching the lab from over a partition" loading="lazy"><p class="role">Our lab assistant</p><h3>Our tabby kitten</h3></div><div class="card person"><img src="assets/team/lab-kedisi-4.jpg" alt="Our black cat looking up at the camera in the lab" loading="lazy"><p class="role">Our lab assistant</p><h3>Our black cat</h3></div><div class="card person"><img src="assets/team/misafir-kopek-v2.jpg" alt="A puppy who visited our laboratory" loading="lazy"><p class="role">Our lab guest</p><h3>Our puppy</h3></div>`);
+ $('staff').insertAdjacentHTML('beforeend', `<div class="card person"><img src="assets/team/lab-kedisi-sari-v2.jpg" alt="Our ginger cat sitting on a chair next to the microscope" loading="lazy"><p class="role">Our lab assistant</p><h3>Our ginger cat</h3></div><div class="card person"><img src="assets/team/lab-kedisi-3.jpg" alt="Our tabby kitten watching the lab from over a partition" loading="lazy"><p class="role">Our lab assistant</p><h3>Our tabby kitten</h3></div><div class="card person"><img src="assets/team/lab-kedisi-4.jpg" alt="Our black cat looking up at the camera in the lab" loading="lazy"><p class="role">Our lab assistant</p><h3>Our black cat</h3></div><div class="card person"><img class="wideph" src="assets/team/misafir-kopek-genis.jpg" alt="A puppy who visited our laboratory" loading="lazy"><p class="role">Our lab guest</p><h3>Our puppy</h3></div>`);
  const pdlg = document.createElement('dialog'); pdlg.id = 'persondlg'; document.body.append(pdlg);
  const plinks = p => [['Google Scholar',p.scholar],['ORCID',p.orcid],['ResearchGate',p.researchgate],['LinkedIn',p.linkedin],['E-mail',p.eposta&&('mailto:'+p.eposta)]].filter(x=>x[1]);
  $('staff').addEventListener('click', e => {
