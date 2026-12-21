@@ -184,6 +184,7 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
 .pubs li{transition:border-color .15s}
 .pubs li:hover{border-color:light-dark(#9db8df,#3b5596)}
 #liftup li{background:light-dark(#fffaf0,#17193d);border-color:light-dark(#f1e2bb,#463f2c);border-left:4px solid var(--gold)}
+@media(min-width:601px){#liftup li{grid-template-columns:104px minmax(0,1fr)}}
 #t2209 li{background:light-dark(#f2f7fd,#0f1f4d);border-color:light-dark(#cfe0f3,#2a4580);border-left:4px solid var(--sky)}
 #projects li{background:light-dark(#fffaf0,#17193d);border-color:light-dark(#f1e2bb,#463f2c);border-left:4px solid var(--gold)}
 </style>
@@ -483,6 +484,7 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
   ['2024',0,'Structural Analysis of Parts Produced by FDM Additive Manufacturing Using the RVE Homogenization Method','Mustafa Kaan Bostancıoğlu, Oğuzhan Emre Sağer, Muratcan Çalış'],
   ['2024',0,'Investigation of Burns and Mechanical Properties Resulting from the Hand Cutting Method of Composite Material','Gediz Bal, Muhammet Eren Kalyoncu, Muhammed Eren Tıraş'],
   ['2023',0,'Manufacturing and Testing of Lattice Cell Structures with Different Polymer Materials','Fatih Mehmet Karkınlı, İlkay Kokoç, Hasan Can Aydın'],
+  ['2021–2023',0,'Static Strength of Sandwich Panels after Impact Damage','Mustafa Bilgin (MSc)'],
  ].map(([y,on,t,n])=>`<li><span class="y">${y}</span><span><span class="tag${on?'':' done'}">${on?'Ongoing':'Completed'}</span><b class="t">${t}</b><span class="m">${n}</span></span></li>`).join('');
 
  // TÜBİTAK 2209 projeleri: [yıl, program, başlık, ekip]
@@ -604,7 +606,6 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
   [1,'2026','TUSAŞ LIFT-UP (2 projects)','Undergraduate research projects','Advisor'],
   [1,'2026–2029','TÜBİTAK 1001','Bioinspired Post-Shock Isolation Metamaterial: Design and Ballistic Validation of a Multi-Axis Interlocking Hybrid Shield (Lead: ITU, GTÜ: research partner)','Researcher'],
   [0,'2022–2023','TÜBİTAK 1002','Investigation of the Crushing Behaviour of Hierarchical Cellular Auxetic Structures and Optimization of Their Mechanical Performance','Principal investigator'],
-  [0,'2021–2023','TUSAŞ MSc programme','Static strength of sandwich panels after impact damage','Advisor'],
   [0,'2022','Jon Rieger Seed Grant, University of Louisville (USA)','Lattice-based design of additively manufactured COVID-19 test swabs and investigation of custom designs under mechanical loading for patient safety and comfort','Researcher']
  ].map(([on,y,f,t,r])=>`<li><span class="y" style="font-size:15px">${y}</span><span><span class="tag${on?'':' done'}">${on?'Ongoing':'Completed'}</span><b>${f}</b>. ${t}.</span></li>`).join('');
 
