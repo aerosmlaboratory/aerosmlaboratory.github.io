@@ -352,7 +352,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  const $ = id => document.getElementById(id);
 
  $('stats').innerHTML = [
-  ['19','Dergi makalesi'],['23','Bildiri ve kitap bölümü'],['5','Araştırma projesi'],['6','Tamamlanan YL tezi'],['15','TÜBİTAK 2209 öğrenci projesi'],['11','TUSAŞ LIFT-UP projesi']
+  ['19','Dergi makalesi'],['23','Bildiri ve kitap bölümü'],['5','Araştırma projesi'],['7','Tamamlanan YL tezi'],['15','TÜBİTAK 2209 öğrenci projesi'],['11','TUSAŞ LIFT-UP projesi']
  ].map(([n,t])=>`<div class="stat"><b>${n}</b>${t}</div>`).join('');
 
  // Araştırma alanı çizimleri (64x64, iki tonlu)
@@ -517,6 +517,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  });
 
  $('theses').innerHTML = [
+  ['2027','Abdulkerim Çakı','Ballistic response of sandwich panels with surface-based core structures under bullet impact'],
   ['2025','Samet Göner','Investigation of stress and velocity relation in complex geometric structures: Calculation of the constant coefficient'],
   ['2025','Mehmet Enes Yalçın','Mixed Flow Military Turbofan Control Strategies'],
   ['2025','Melih İçinsel','Preliminary Turbofan Engine Design, Weight and Estimation'],
