@@ -189,6 +189,7 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
 #projects li{background:light-dark(#fffaf0,#17193d);border-color:light-dark(#f1e2bb,#463f2c);border-left:4px solid var(--gold)}
 .card .fphoto{display:block;width:calc(100% + 48px);max-width:none;margin:-24px -24px 16px;aspect-ratio:4/5;object-fit:cover;border-radius:13px 13px 0 0}
 #devices{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.door{margin:0 0 28px}.door img{display:block;width:100%;aspect-ratio:3/1;object-fit:cover;border-radius:14px;border:1px solid var(--line)}.door figcaption{font-size:14px;color:var(--mute);margin-top:8px}
 </style>
 </head>
 <body>
@@ -329,6 +330,7 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
  <div class="wrap">
   <h2>Olanaklar</h2>
   <p class="lead">Laboratuvarımızdaki üretim, inceleme ve test olanakları.</p>
+  <figure class="door"><img src="assets/fac/lab-kapi.jpg" alt="Aero S&amp;M Lab kapısındaki laboratuvar tabelası" loading="lazy"><figcaption>Laboratuvarımızın girişi, GTÜ Havacılık ve Uzay Bilimleri Fakültesi</figcaption></figure>
   <div class="grid" id="facilities"></div>
   <h3 class="subh">Cihazlarımız</h3>
   <div class="grid" id="devices"></div>
@@ -625,6 +627,7 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
  $('devices').innerHTML = [
   ['Darbe deneyi','Düşük hızlı darbe deneyleri; kuvvet–zaman verisinin kaydedilmesi ve sönümlenen enerjinin değerlendirilmesi.','assets/fac/darbe.jpg','Darbe deneyinde kaydedilen kuvvet–zaman eğrisi'],
   ['Statik çekme deneyi','Üniversal test cihazında standart numunelerle çekme deneyleri; dayanım, rijitlik ve kopma davranışının belirlenmesi.','assets/fac/cekme.jpg','Üniversal test cihazının çeneleri arasında çekme numunesi'],
+  ['Kompozit üretimi (vakum infüzyon)','Vakum pompası ve torbalama malzemeleriyle vakum infüzyon yöntemiyle kompozit panel ve sandviç yapı üretimi.','assets/fac/kompozit-uretim.jpg','Vakum infüzyon düzeneği ve vakum pompası'],
   ['Stereo optik mikroskop','Bresser Analyth STR stereo mikroskopla numune yüzeylerinin ve hasar bölgelerinin derinlik algılı (3B görüşlü) incelenmesi.','assets/fac/stereo-mikroskop.jpg','Bresser Analyth STR stereo optik mikroskop'],
   ['SLA 3B yazıcı ve kürleme ünitesi','Anycubic Photon Mono M5s reçine (SLA) yazıcıyla yüksek çözünürlüklü numune üretimi; Anycubic Wash &amp; Cure 3 ile yıkama ve kürleme.','assets/fac/sla.jpg','Anycubic Photon Mono M5s SLA yazıcı ve Wash &amp; Cure 3 kürleme ünitesi'],
   ['Mekanik karıştırıcı','Serlab mekanik karıştırıcıyla 2100 rpm’ye kadar devirde reçine, köpük ve katkılı karışımların hazırlanması.','assets/fac/karistirici.jpg','Serlab mekanik karıştırıcı'],
