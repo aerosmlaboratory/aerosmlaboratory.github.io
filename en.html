@@ -187,6 +187,8 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
 @media(min-width:601px){#liftup li{grid-template-columns:104px minmax(0,1fr)}}
 #t2209 li{background:light-dark(#f2f7fd,#0f1f4d);border-color:light-dark(#cfe0f3,#2a4580);border-left:4px solid var(--sky)}
 #projects li{background:light-dark(#fffaf0,#17193d);border-color:light-dark(#f1e2bb,#463f2c);border-left:4px solid var(--gold)}
+.card .fphoto{display:block;width:calc(100% + 48px);max-width:none;margin:-24px -24px 16px;aspect-ratio:4/5;object-fit:cover;border-radius:13px 13px 0 0}
+#devices{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 </style>
 </head>
 <body>
@@ -328,6 +330,8 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
   <h2>Facilities</h2>
   <p class="lead">Manufacturing, inspection and testing capabilities of our laboratory.</p>
   <div class="grid" id="facilities"></div>
+  <h3 class="subh">Our equipment</h3>
+  <div class="grid" id="devices"></div>
  </div>
 </section>
 
@@ -616,6 +620,13 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
   ['f_utm','Mechanical testing','Compression, tension, bending and shear tests.'],
   ['f_tele','Space observation events','Space observation events with a telescope.']
  ].map(([i,h,p])=>`<div class="card">${rsvg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
+
+ // Cihazlar: [başlık, açıklama, fotoğraf, alt metin]
+ $('devices').innerHTML = [
+  ['Stereo optical microscope','Depth-perceiving (3D view) inspection of specimen surfaces and damage zones with a Bresser Analyth STR stereo microscope.','assets/fac/stereo-mikroskop.jpg','Bresser Analyth STR stereo optical microscope'],
+  ['SLA 3D printer and curing unit','High-resolution specimen production with an Anycubic Photon Mono M5s resin (SLA) printer; washing and curing with an Anycubic Wash &amp; Cure 3.','assets/fac/sla.jpg','Anycubic Photon Mono M5s SLA printer and Wash &amp; Cure 3 curing unit'],
+  ['Mechanical stirrer','Preparation of resin, foam and filled mixtures with a Serlab overhead stirrer at speeds up to 2100 rpm.','assets/fac/karistirici.jpg','Serlab mechanical stirrer']
+ ].map(([h,p,img,alt])=>`<div class="card"><img class="fphoto" src="${img}" alt="${alt}" loading="lazy"><h3>${h}</h3><p>${p}</p></div>`).join('');
 
  const NEWS = [
   ['December 2026','Event on multiphase metamaterials in aerospace and SEM damage analysis','On 2 December 2026 we held an event for undergraduate students at the Aerospace Faculty, sharing the compressive behaviour of advanced metamaterials in aerospace structures and SEM-based damage analysis. The event was part of the GTÜ 110 course.','','assets/news/sem-etkinligi-2026.jpg','A moment from the event: a classroom full of students','We held an event for undergraduates on the compressive behaviour of metamaterials and SEM damage analysis.'],

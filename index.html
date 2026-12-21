@@ -187,6 +187,8 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
 @media(min-width:601px){#liftup li{grid-template-columns:104px minmax(0,1fr)}}
 #t2209 li{background:light-dark(#f2f7fd,#0f1f4d);border-color:light-dark(#cfe0f3,#2a4580);border-left:4px solid var(--sky)}
 #projects li{background:light-dark(#fffaf0,#17193d);border-color:light-dark(#f1e2bb,#463f2c);border-left:4px solid var(--gold)}
+.card .fphoto{display:block;width:calc(100% + 48px);max-width:none;margin:-24px -24px 16px;aspect-ratio:4/5;object-fit:cover;border-radius:13px 13px 0 0}
+#devices{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 </style>
 </head>
 <body>
@@ -328,6 +330,8 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
   <h2>Olanaklar</h2>
   <p class="lead">Laboratuvarımızdaki üretim, inceleme ve test olanakları.</p>
   <div class="grid" id="facilities"></div>
+  <h3 class="subh">Cihazlarımız</h3>
+  <div class="grid" id="devices"></div>
  </div>
 </section>
 
@@ -616,6 +620,13 @@ h2+.lead+.subh,.subh:first-child{margin-top:8px}
   ['f_utm','Mekanik testler','Basma, çekme, eğme ve kayma testleri.'],
   ['f_tele','Uzay gözlem etkinlikleri','Teleskopla uzay gözlem etkinlikleri.']
  ].map(([i,h,p])=>`<div class="card">${rsvg(i)}<h3>${h}</h3><p>${p}</p></div>`).join('');
+
+ // Cihazlar: [başlık, açıklama, fotoğraf, alt metin]
+ $('devices').innerHTML = [
+  ['Stereo optik mikroskop','Bresser Analyth STR stereo mikroskopla numune yüzeylerinin ve hasar bölgelerinin derinlik algılı (3B görüşlü) incelenmesi.','assets/fac/stereo-mikroskop.jpg','Bresser Analyth STR stereo optik mikroskop'],
+  ['SLA 3B yazıcı ve kürleme ünitesi','Anycubic Photon Mono M5s reçine (SLA) yazıcıyla yüksek çözünürlüklü numune üretimi; Anycubic Wash &amp; Cure 3 ile yıkama ve kürleme.','assets/fac/sla.jpg','Anycubic Photon Mono M5s SLA yazıcı ve Wash &amp; Cure 3 kürleme ünitesi'],
+  ['Mekanik karıştırıcı','Serlab mekanik karıştırıcıyla 2100 rpm’ye kadar devirde reçine, köpük ve katkılı karışımların hazırlanması.','assets/fac/karistirici.jpg','Serlab mekanik karıştırıcı']
+ ].map(([h,p,img,alt])=>`<div class="card"><img class="fphoto" src="${img}" alt="${alt}" loading="lazy"><h3>${h}</h3><p>${p}</p></div>`).join('');
 
  const NEWS = [
   ['Aralık 2026','Havacılıkta çok fazlı metamalzemeler ve SEM hasar analizi etkinliği','2 Aralık 2026’da Havacılık ve Uzay Bilimleri Fakültesi’nde lisans öğrencilerine yönelik bir etkinlik düzenledik. Havacılık ve uzay yapılarındaki ileri metamalzemelerin basma davranışını ve SEM tabanlı hasar analizi süreçlerini paylaştık. Etkinlik GTÜ 110 dersi kapsamındaydı.','','assets/news/sem-etkinligi-2026.jpg','Etkinlikten bir kare: öğrencilerle dolu derslik','Lisans öğrencilerine metamalzemelerin basma davranışı ve SEM hasar analizi üzerine bir etkinlik düzenledik.'],
